@@ -1,0 +1,2196 @@
+:host {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100dvh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.game-shell {
+  width: min(430px, 100vw, calc(100dvh * 430 / 932));
+  height: auto;
+  aspect-ratio: 430 / 932;
+  max-height: 100dvh;
+  min-height: 0;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #f4f6ff;
+  background: #080d18;
+  font-family: 'Segoe UI', sans-serif;
+  border-left: 1px solid #18253b;
+  border-right: 1px solid #18253b;
+}
+
+// HEADER
+
+.topbar {
+  height: 72px;
+  min-height: 72px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0c1424;
+  border-bottom: 1px solid #1b2940;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  strong {
+    display: block;
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  small {
+    color: #48baff;
+    font-size: 9px;
+    letter-spacing: 4px;
+    font-weight: 800;
+  }
+}
+
+.brand-icon {
+  color: #48baff;
+  font-size: 30px;
+  filter: drop-shadow(0 0 8px #168dff);
+}
+
+.manager-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #17243a;
+  border: 1px solid #30415e;
+}
+
+// CONTENUTO
+
+.game-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 22px 18px 30px;
+  scrollbar-width: thin;
+  scrollbar-color: #263d5e transparent;
+}
+
+// INTESTAZIONE CLUB
+
+.club-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+
+  h1 {
+    font-size: 22px;
+    margin: 3px 0;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    color: #8492aa;
+    font-size: 12px;
+    margin: 0;
+  }
+}
+
+.club-logo {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(145deg, #163c65, #0c1a31);
+  border: 1px solid #398ed3;
+  border-radius: 14px;
+  color: #65caff;
+  font-size: 19px;
+  font-weight: 900;
+  box-shadow: 0 0 18px #0876d326;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 4px;
+  }
+}
+
+.eyebrow {
+  display: block;
+  color: #54baff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+// BANNER
+
+.welcome-card {
+  min-height: 235px;
+  position: relative;
+  overflow: hidden;
+  padding: 23px 20px;
+  margin-bottom: 17px;
+  border-radius: 16px;
+  border: 1px solid #26476b;
+  background:
+    radial-gradient(circle at 90% 15%, #15518a55, transparent 40%),
+    linear-gradient(135deg, #142a46, #0c1527 75%);
+
+  h2 {
+    position: relative;
+    z-index: 1;
+    font-size: 29px;
+    line-height: 1.1;
+    margin: 14px 0 10px;
+    font-weight: 900;
+  }
+
+  p {
+    position: relative;
+    z-index: 1;
+    max-width: 235px;
+    color: #aab9cf;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  button {
+    position: relative;
+    z-index: 2;
+    margin-top: 12px;
+    padding: 12px 15px;
+    border: 0;
+    border-radius: 7px;
+    background: linear-gradient(90deg, #1689df, #42b8ff);
+    color: white;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+  }
+
+  button span {
+    margin-left: 8px;
+  }
+}
+
+.lightning {
+  position: absolute;
+  right: -9px;
+  bottom: 18px;
+  color: #45aaff;
+  font-size: 112px;
+  opacity: 0.12;
+  transform: rotate(-12deg);
+}
+
+// BUDGET
+
+.budget-card {
+  min-height: 91px;
+  padding: 16px 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  border: 1px solid #263b52;
+  border-radius: 13px;
+  background: linear-gradient(110deg, #111e30, #101827);
+
+  strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 27px;
+    color: #f5c96a;
+  }
+
+  strong small {
+    font-size: 12px;
+    color: #b7a16d;
+  }
+}
+
+.coin-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #59451f33;
+  border: 1px solid #9c793b;
+  color: #f5c96a;
+  font-size: 26px;
+}
+
+// TITOLI E SCHEDE
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+
+  h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  span {
+    color: #55baff;
+    font-size: 11px;
+    font-weight: 800;
+  }
+}
+
+.squad-section,
+.activity-section {
+  margin-bottom: 25px;
+}
+
+.empty-card {
+  min-height: 165px;
+  padding: 20px;
+  text-align: center;
+  border: 1px dashed #30435d;
+  border-radius: 13px;
+  background: #0e1726;
+
+  h4 {
+    margin: 9px 0 6px;
+    font-size: 14px;
+  }
+
+  p {
+    max-width: 240px;
+    margin: 0 auto;
+    color: #8290a7;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}
+
+.football-icon {
+  font-size: 31px;
+  opacity: 0.8;
+}
+
+.objective {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  margin-bottom: 9px;
+  border: 1px solid #1d2b40;
+  border-radius: 10px;
+  background: #0e1726;
+
+  > span {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: #172942;
+    border-radius: 9px;
+    font-size: 17px;
+  }
+
+  strong {
+    display: block;
+    font-size: 12px;
+  }
+
+  p {
+    margin: 4px 0 0;
+    color: #8290a7;
+    font-size: 10px;
+  }
+
+  small {
+    margin-left: auto;
+    color: #56baff;
+    font-size: 11px;
+    font-weight: 800;
+  }
+}
+
+.page-header {
+  margin-bottom: 25px;
+
+  h1 {
+    margin: 8px 0;
+    font-size: 27px;
+    font-weight: 900;
+  }
+
+  p {
+    color: #8290a7;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}
+
+.action-button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #1689df, #42b8ff);
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+// RIEPILOGO ROSA
+
+.squad-summary {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+
+  > div {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #263b52;
+    border-radius: 10px;
+    background: #101b2c;
+  }
+
+  span {
+    display: block;
+    color: #8290a7;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 800;
+  }
+
+  strong {
+    display: block;
+    margin-top: 7px;
+    font-size: 20px;
+    color: #55baff;
+  }
+}
+
+// CAMPO DA CALCIO
+
+.formation-section {
+  margin-bottom: 26px;
+}
+
+.formation-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+
+  h3 {
+    margin: 5px 0 0;
+    font-size: 23px;
+    font-weight: 900;
+  }
+}
+
+.auto-badge {
+  padding: 8px 10px;
+  border: 1px solid #287ebd;
+  border-radius: 7px;
+  background: #1768a522;
+  color: #62baff;
+  font-size: 9px;
+  font-weight: 900;
+}
+
+.football-pitch {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 0.76;
+  overflow: hidden;
+  border: 2px solid #a2c6a066;
+  border-radius: 9px;
+  background: repeating-linear-gradient(
+    0deg,
+    #174b37 0px,
+    #174b37 65px,
+    #1b563d 65px,
+    #1b563d 130px
+  );
+  box-shadow: inset 0 0 30px #071d13aa;
+}
+
+.pitch-lines {
+  position: absolute;
+  inset: 9px;
+  border: 1px solid #d5efdc88;
+  border-radius: 2px;
+}
+
+.pitch-center-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #d5efdc88;
+}
+
+.pitch-center-circle {
+  position: absolute;
+  width: 24%;
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #d5efdc88;
+  border-radius: 50%;
+}
+
+.pitch-box {
+  position: absolute;
+  left: 25%;
+  width: 50%;
+  height: 16%;
+  border: 1px solid #d5efdc88;
+
+  &.top {
+    top: 0;
+    border-top: 0;
+  }
+
+  &.bottom {
+    bottom: 0;
+    border-bottom: 0;
+  }
+}
+
+.pitch-small-box {
+  position: absolute;
+  left: 38%;
+  width: 24%;
+  height: 6%;
+  border: 1px solid #d5efdc88;
+
+  &.top {
+    top: 0;
+    border-top: 0;
+  }
+
+  &.bottom {
+    bottom: 0;
+    border-bottom: 0;
+  }
+}
+
+.pitch-corner {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #d5efdc88;
+  border-radius: 50%;
+
+  &.top-left {
+    top: -8px;
+    left: -8px;
+  }
+
+  &.top-right {
+    top: -8px;
+    right: -8px;
+  }
+
+  &.bottom-left {
+    bottom: -8px;
+    left: -8px;
+  }
+
+  &.bottom-right {
+    bottom: -8px;
+    right: -8px;
+  }
+}
+
+// GIOCATORI SUL CAMPO
+
+.formation-slot {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  width: 22%;
+  display: flex;
+  justify-content: center;
+}
+
+.formation-player,
+.empty-slot {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.formation-player {
+  cursor: pointer;
+  border-radius: 8px;
+  transition:
+    transform 0.15s ease,
+    filter 0.15s ease;
+
+  &:hover {
+    filter: brightness(1.2);
+    transform: scale(1.06);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #65caff;
+    outline-offset: 3px;
+  }
+}
+
+.formation-rating {
+  min-width: 27px;
+  padding: 3px 5px;
+  border-radius: 5px;
+  background: #101827;
+  color: white;
+  border: 1px solid #7fa8c8;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.formation-avatar {
+  width: 35px;
+  height: 35px;
+  margin-top: 3px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #e6f4ff;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #2476b9, #123354);
+  font-size: 18px;
+  box-shadow: 0 2px 8px #0008;
+}
+
+.formation-player strong {
+  max-width: 100%;
+  margin-top: 3px;
+  overflow: hidden;
+  color: white;
+  font-size: 9px;
+  font-weight: 900;
+  text-shadow: 0 1px 3px #000;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.formation-player small,
+.empty-slot small {
+  margin-top: 2px;
+  color: #e4f4e9;
+  font-size: 8px;
+  font-weight: 900;
+  text-shadow: 0 1px 3px #000;
+}
+
+.empty-slot span {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed #d5efdcbb;
+  border-radius: 50%;
+  background: #0b281c99;
+  color: #d5efdc;
+  font-size: 22px;
+}
+
+.formation-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 12px;
+
+  span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #9eacc1;
+    font-size: 9px;
+  }
+}
+
+.legend-dot {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  border-radius: 50%;
+
+  &.attack {
+    background: #f18b67;
+  }
+
+  &.midfield {
+    background: #66c5ff;
+  }
+
+  &.defense {
+    background: #8ed68d;
+  }
+
+  &.goalkeeper {
+    background: #f5c96a;
+  }
+}
+
+// PANCHINA E LISTA
+
+.bench-section,
+.squad-list-section {
+  margin-bottom: 25px;
+}
+
+.player-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-card {
+  padding: 13px;
+  border: 1px solid #263b52;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #121f32, #0d1726);
+}
+
+.player-overall {
+  width: 48px;
+  min-width: 48px;
+  height: 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3b6590;
+  border-radius: 9px;
+  background: #142b46;
+
+  strong {
+    color: #f4f6ff;
+    font-size: 19px;
+    line-height: 1;
+    font-weight: 900;
+  }
+
+  span {
+    margin-top: 5px;
+    color: #55baff;
+    font-size: 9px;
+    font-weight: 900;
+  }
+}
+
+.player-info {
+  flex: 1;
+  min-width: 0;
+
+  strong {
+    display: block;
+    overflow: hidden;
+    color: #f4f6ff;
+    font-size: 13px;
+    font-weight: 800;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  > span {
+    display: block;
+    margin-top: 4px;
+    color: #9aabc2;
+    font-size: 10px;
+  }
+
+  > small {
+    display: block;
+    margin-top: 4px;
+    color: #8290a7;
+    font-size: 9px;
+  }
+}
+
+.rarity-tag,
+.rarity-text {
+  font-weight: 800;
+}
+
+.rarity-base {
+  color: #b6c0ce;
+  background: #7e8a9a22;
+  border: 1px solid #69788b;
+}
+
+.rarity-comune {
+  color: #75d6a0;
+  background: #267c4922;
+  border: 1px solid #398c60;
+}
+
+.rarity-raro {
+  color: #62baff;
+  background: #1768a522;
+  border: 1px solid #287ebd;
+}
+
+.rarity-epico {
+  color: #c39aff;
+  background: #743bb522;
+  border: 1px solid #8753c2;
+}
+
+.rarity-leggendario {
+  color: #ffd477;
+  background: #a77a1e22;
+  border: 1px solid #b78a36;
+}
+
+.squad-player {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease;
+
+  &:hover {
+    border-color: #398ed3;
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #48baff;
+    outline-offset: 2px;
+  }
+}
+
+// MERCATO
+
+.market-budget {
+  margin-bottom: 22px;
+}
+
+.market-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+
+  h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  span {
+    display: block;
+    margin-top: 4px;
+    color: #8290a7;
+    font-size: 10px;
+  }
+
+  .market-count {
+    color: #55baff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+}
+
+.market-message {
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #2a6390;
+  border-radius: 9px;
+  background: #102b43;
+  color: #8bd1ff;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.player-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  border-radius: 8px;
+
+  &:hover {
+    filter: brightness(1.2);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #48baff;
+    outline-offset: 3px;
+  }
+}
+
+.rarity-tag {
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.player-techniques {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 13px;
+  padding-top: 10px;
+  border-top: 1px solid #223249;
+}
+
+.technique-heading {
+  width: 100%;
+  margin-bottom: 3px;
+  color: #8290a7;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+}
+
+.technique {
+  padding: 5px 7px;
+  border: 1px solid #2c405b;
+  border-radius: 5px;
+  background: #17263b;
+  color: #b9c9de;
+  font-size: 9px;
+}
+
+.player-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 13px;
+  padding-top: 10px;
+  border-top: 1px solid #223249;
+}
+
+.player-price {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+
+  strong {
+    color: #f5c96a;
+    font-size: 21px;
+    font-weight: 900;
+  }
+
+  span {
+    color: #b7a16d;
+    font-size: 9px;
+    font-weight: 800;
+  }
+}
+
+.buy-button {
+  min-width: 112px;
+  padding: 11px 13px;
+  border: 0;
+  border-radius: 7px;
+  background: linear-gradient(90deg, #1689df, #42b8ff);
+  color: white;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+
+  &:disabled {
+    background: #273448;
+    color: #74839a;
+    cursor: not-allowed;
+  }
+
+  &:not(:disabled):active {
+    transform: scale(0.97);
+  }
+}
+
+// CLUB
+
+.club-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #263b52;
+  border-radius: 13px;
+  background: #101b2c;
+
+  h2 {
+    margin: 15px 0 5px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  > span {
+    color: #8290a7;
+    font-size: 12px;
+  }
+}
+
+.club-logo.large {
+  width: 85px;
+  height: 85px;
+  min-width: 85px;
+  font-size: 27px;
+
+  img {
+    padding: 8px;
+  }
+}
+
+// MENU INFERIORE
+
+.bottom-nav {
+  height: 72px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: #0c1424;
+  border-top: 1px solid #1b2940;
+  padding-bottom: env(safe-area-inset-bottom);
+
+  button {
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+    flex: 1;
+    height: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #78879e;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.2s ease;
+  }
+
+  button span {
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  button.selected {
+    color: #4bbaff;
+  }
+
+  button:focus-visible {
+    outline: 2px solid #48baff;
+    outline-offset: -4px;
+  }
+
+  button:active {
+    background: #17243a;
+  }
+}
+
+// FILTRI MERCATO
+
+.market-filters {
+  padding: 15px;
+  margin-bottom: 22px;
+  border: 1px solid #263b52;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #121f32, #0d1726);
+}
+
+.filter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+
+  h3 {
+    margin: 0;
+    color: #f4f6ff;
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+  button {
+    padding: 6px 9px;
+    border: 1px solid #287ebd;
+    border-radius: 6px;
+    background: #1768a522;
+    color: #62baff;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+  }
+}
+
+.market-search {
+  display: block;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  margin-bottom: 13px;
+  border: 1px solid #30445e;
+  border-radius: 8px;
+  outline: none;
+  background: #0b1422;
+  color: #f4f6ff;
+  font-family: inherit;
+  font-size: 11px;
+
+  &::placeholder {
+    color: #718198;
+  }
+
+  &:focus {
+    border-color: #42b8ff;
+    box-shadow: 0 0 0 2px #42b8ff18;
+  }
+}
+
+.filter-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  label {
+    color: #8290a7;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 1.2px;
+  }
+
+  select {
+    width: 100%;
+    height: 39px;
+    padding: 0 10px;
+    border: 1px solid #30445e;
+    border-radius: 7px;
+    outline: none;
+    background: #0b1422;
+    color: #e7efff;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+
+    &:focus {
+      border-color: #42b8ff;
+    }
+
+    option {
+      background: #101b2c;
+      color: #f4f6ff;
+    }
+  }
+}
+
+// ==========================================
+// SCHEDA DETTAGLIATA GIOCATORE
+// ==========================================
+
+.player-detail-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 25px 20px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #345477 transparent;
+  background:
+    radial-gradient(circle at 85% 12%, #1765a52b, transparent 32%),
+    radial-gradient(circle at 5% 55%, #174c7b1c, transparent 35%),
+    linear-gradient(160deg, #101d31, #080d18 65%);
+  animation: detail-appear 0.2s ease-out;
+}
+
+@keyframes detail-appear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// INTESTAZIONE SCHEDA
+
+.player-detail-header {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #263b52;
+}
+
+.detail-close {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #3a526e;
+  border-radius: 9px;
+  background: #17263b;
+  color: #dceaff;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    background: #243d5b;
+    border-color: #55baff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #48baff;
+    outline-offset: 3px;
+  }
+}
+
+// IDENTITÀ GIOCATORE
+
+.player-detail-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 7px 0 12px;
+}
+
+.detail-overall {
+  width: 88px;
+  min-width: 88px;
+  height: 96px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #398ed3;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1a3e62, #10243d);
+  color: #f4f8ff;
+  font-size: 37px;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 0 25px #1689df22;
+
+  small {
+    margin-top: 8px;
+    color: #82cfff;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+  }
+
+  &.rarity-base {
+    border-color: #69788b;
+  }
+
+  &.rarity-comune {
+    border-color: #398c60;
+  }
+
+  &.rarity-raro {
+    border-color: #287ebd;
+  }
+
+  &.rarity-epico {
+    border-color: #8753c2;
+  }
+
+  &.rarity-leggendario {
+    border-color: #b78a36;
+    box-shadow: 0 0 25px #f5c96a22;
+  }
+}
+
+.detail-player-name {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    margin: 0 0 6px;
+    color: #ffffff;
+    font-size: 21px;
+    line-height: 1.15;
+    font-weight: 900;
+    overflow-wrap: anywhere;
+  }
+
+  > span {
+    display: block;
+    color: #91a5bf;
+    font-size: 11px;
+  }
+}
+
+.detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 11px;
+
+  span {
+    padding: 5px 7px;
+    border: 1px solid #304965;
+    border-radius: 5px;
+    background: #152840;
+    color: #a9c5e1;
+    font-size: 9px;
+    font-weight: 800;
+  }
+
+  span.rarity-base,
+  span.rarity-comune,
+  span.rarity-raro,
+  span.rarity-epico,
+  span.rarity-leggendario {
+    background: #142237;
+  }
+}
+
+// PE E PT
+
+.detail-resource-grid {
+  display: flex;
+  gap: 10px;
+}
+
+.detail-resource {
+  flex: 1;
+  min-height: 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #344965;
+  border-radius: 11px;
+  background: linear-gradient(145deg, #15263c, #101a2b);
+
+  span {
+    color: #7fbfff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+  }
+
+  strong {
+    margin-top: 6px;
+    color: #f4f6ff;
+    font-size: 23px;
+    font-weight: 900;
+  }
+}
+
+// SEZIONI DETTAGLIO
+
+.detail-section {
+  padding: 15px;
+  border: 1px solid #263b52;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #111e30, #0d1726);
+}
+
+.detail-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 17px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #263b52;
+
+  h3 {
+    margin: 0;
+    color: #f4f6ff;
+    font-size: 15px;
+    font-weight: 900;
+  }
+
+  span {
+    color: #55baff;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+}
+
+// STATISTICHE
+
+.detail-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detail-stat {
+  display: grid;
+  grid-template-columns: 1fr 35px;
+  align-items: center;
+  gap: 7px 10px;
+
+  > span {
+    color: #b6c5d9;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  > strong {
+    color: #f4f6ff;
+    font-size: 12px;
+    font-weight: 900;
+    text-align: right;
+  }
+}
+
+.stat-track {
+  grid-column: 1 / -1;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #26364c;
+}
+
+.stat-fill {
+  height: 100%;
+  min-width: 2px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #1478c7, #53c3ff);
+  box-shadow: 0 0 9px #35aaff55;
+  transition: width 0.3s ease;
+}
+
+// TECNICHE SPECIALI
+
+.detail-techniques {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.detail-technique {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 11px;
+  border: 1px solid #30445e;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #172b43, #111d30);
+
+  strong {
+    flex: 1;
+    min-width: 0;
+    color: #e5f1ff;
+    font-size: 11px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+  }
+}
+
+.technique-number {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #287ebd;
+  border-radius: 7px;
+  background: #1768a522;
+  color: #65caff;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.technique-lightning {
+  color: #f5c96a;
+  font-size: 16px;
+  filter: drop-shadow(0 0 5px #f5c96a55);
+}
+
+.no-techniques {
+  margin: 0;
+  color: #8290a7;
+  font-size: 11px;
+  text-align: center;
+}
+
+// PULSANTE CHIUSURA
+
+.detail-back-button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 13px;
+  border: 1px solid #398ed3;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #126bb0, #1689df);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px #0876d326;
+  transition:
+    filter 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    filter: brightness(1.15);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #8bd1ff;
+    outline-offset: 3px;
+  }
+}
+
+// ==========================================
+// AGGIORNAMENTO MERCATO
+// ==========================================
+
+.market-heading {
+  gap: 12px;
+  align-items: center;
+}
+
+.refresh-market-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-shrink: 0;
+
+  min-height: 38px;
+  padding: 0 13px;
+
+  border: 1px solid rgba(255, 65, 85, 0.45);
+  border-radius: 9px;
+
+  background: rgba(255, 55, 75, 0.1);
+  color: #ff5265;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  span {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1;
+    transition: transform 0.35s ease;
+  }
+
+  &:hover {
+    background: rgba(255, 55, 75, 0.2);
+    border-color: #ff5265;
+    box-shadow: 0 0 14px rgba(255, 55, 75, 0.15);
+  }
+
+  &:hover span {
+    transform: rotate(180deg);
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #ff5265;
+    outline-offset: 3px;
+  }
+}
+
+.market-rotation-info {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-top: 10px;
+  margin-bottom: 14px;
+
+  color: #9299a8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  span {
+    margin: 0;
+    color: #ff5265;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .refresh-market-button {
+    padding: 0 9px;
+    font-size: 9px;
+    gap: 5px;
+  }
+
+  .market-heading {
+    gap: 7px;
+  }
+}
+
+// ==========================================
+// MENU PRINCIPALE E NUOVA CARRIERA
+// ==========================================
+
+.start-screen {
+  justify-content: space-between;
+  padding: 45px 25px 25px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #123d65 0%, transparent 55%),
+    linear-gradient(180deg, #0b1528, #080d18 75%);
+}
+
+.menu-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 105px;
+  text-align: center;
+
+  > span {
+    color: #48baff;
+    font-size: 76px;
+    filter: drop-shadow(0 0 20px #168dff);
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 43px;
+    font-weight: 1000;
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-shadow: 0 0 25px #168dff66;
+  }
+
+  h2 {
+    margin: 3px 0 0;
+    color: #48baff;
+    font-size: 20px;
+    letter-spacing: 11px;
+  }
+
+  p {
+    margin-top: 22px;
+    color: #829cba;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+}
+
+.main-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+  margin-bottom: 90px;
+}
+
+.main-menu-button {
+  width: 100%;
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 17px;
+  border: 1px solid #263d59;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #14243a, #101a2a);
+  color: #c5d5e9;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+
+  > span:first-child {
+    font-size: 21px;
+  }
+
+  &:not(:disabled):hover {
+    border-color: #48baff;
+    transform: translateY(-2px);
+  }
+
+  &:disabled {
+    opacity: 0.38;
+    cursor: not-allowed;
+  }
+
+  &.primary {
+    border-color: #278bd0;
+    background: linear-gradient(100deg, #1267a9, #1689df);
+    color: white;
+    box-shadow: 0 5px 25px #1689df35;
+  }
+}
+
+.menu-arrow,
+.menu-lock {
+  margin-left: auto;
+  font-size: 17px;
+}
+
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color: #52647e;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.setup-screen {
+  background: radial-gradient(ellipse at 50% 30%, #123d65 0%, transparent 55%), #080d18;
+}
+
+.setup-header {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: #0c1424;
+  border-bottom: 1px solid #1b2940;
+
+  > span {
+    color: #55baff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+  }
+}
+
+.setup-back {
+  padding: 9px 12px;
+  border: 1px solid #30415e;
+  border-radius: 7px;
+  background: #17243a;
+  color: #dceaff;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.setup-content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 24px;
+  text-align: center;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #263d5e transparent;
+
+  h1 {
+    max-width: 310px;
+    margin: 17px 0 12px;
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 900;
+  }
+
+  > p {
+    max-width: 290px;
+    color: #91a2ba;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
+
+.setup-preview {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 35px 20px;
+  margin: 35px 0;
+  border: 1px solid #26476b;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #142a46, #0c1527);
+
+  > span {
+    font-size: 55px;
+
+    img {
+      display: block;
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+    }
+  }
+
+  > img {
+    display: block;
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+  }
+
+  strong {
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 2px;
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    color: #829cba;
+    font-size: 11px;
+  }
+}
+
+.start-career-button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #1689df, #42b8ff);
+  color: white;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* ==========================================
+   CREAZIONE SQUADRA - STILI AGGIORNATI
+========================================== */
+
+.setup-content {
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0;
+  padding: 28px 20px 30px;
+
+  > .eyebrow {
+    text-align: center;
+  }
+
+  h1 {
+    margin: 14px 0 10px;
+    font-size: 29px;
+  }
+
+  > p {
+    margin: 0 0 25px;
+  }
+}
+
+/* NOME SQUADRA */
+
+.team-name-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  margin-bottom: 27px;
+  text-align: left;
+
+  label {
+    color: #8fa4bf;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+  }
+
+  input {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #304966;
+    border-radius: 9px;
+    outline: none;
+    background: #101d30;
+    color: #f4f6ff;
+    font-family: inherit;
+    font-size: 13px;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+
+    &::placeholder {
+      color: #687d98;
+    }
+
+    &:focus {
+      border-color: #42b8ff;
+      box-shadow: 0 0 0 3px #42b8ff20;
+    }
+  }
+
+  small {
+    align-self: flex-end;
+    color: #71859f;
+    font-size: 10px;
+  }
+}
+
+/* SELEZIONE STEMMA */
+
+.team-logo-section {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.team-logo-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 15px;
+  text-align: left;
+
+  h2 {
+    margin: 7px 0 0;
+    color: #f4f6ff;
+    font-size: 19px;
+    font-weight: 900;
+  }
+
+  > span {
+    flex-shrink: 0;
+    color: #718ba8;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 0.7px;
+  }
+}
+
+.team-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+  width: 100%;
+}
+
+.team-logo-option {
+  position: relative;
+  min-width: 0;
+  min-height: 91px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 5px;
+
+  border: 1px solid #293d57;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #14243a, #0d1727);
+
+  color: #aebed2;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    background 0.18s ease,
+    box-shadow 0.18s ease;
+
+  img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    pointer-events: none;
+  }
+
+  > span:not(.logo-selected-check) {
+    display: block;
+    width: 100%;
+    overflow-wrap: anywhere;
+    line-height: 1.2;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: #398ed3;
+    background: #172d48;
+  }
+
+  &.selected {
+    border: 2px solid #42b8ff;
+    background: linear-gradient(145deg, #17446b, #10243b);
+    box-shadow: 0 0 15px #1689df35;
+    color: #ffffff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #8bd1ff;
+    outline-offset: 3px;
+  }
+}
+
+.logo-selected-check {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #1689df;
+  color: white;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+/* ANTEPRIMA CLUB */
+
+.team-preview-section {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: left;
+
+  > .eyebrow {
+    margin-bottom: 10px;
+  }
+}
+
+.team-preview-card {
+  width: 100%;
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+
+  border: 1px solid #2c5278;
+  border-radius: 12px;
+  background:
+    radial-gradient(circle at 90% 10%, #1765a52b, transparent 45%),
+    linear-gradient(135deg, #142a46, #0c1527);
+}
+
+.team-preview-logo {
+  width: 67px;
+  height: 67px;
+  min-width: 67px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+
+  border: 1px solid #398ed3;
+  border-radius: 12px;
+  background: #0b192b;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    object-fit: contain;
+  }
+
+  > span {
+    font-size: 32px;
+  }
+}
+
+.team-preview-info {
+  flex: 1;
+  min-width: 0;
+
+  small {
+    display: block;
+    margin-bottom: 5px;
+    color: #55baff;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+  }
+
+  h3 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 900;
+    overflow-wrap: anywhere;
+  }
+
+  > span {
+    color: #829cba;
+    font-size: 10px;
+  }
+}
+
+/* MESSAGGIO DI VALIDAZIONE */
+
+.setup-message {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 13px;
+  margin-bottom: 15px;
+
+  border: 1px solid #a77a3b;
+  border-radius: 8px;
+  background: #a77a3b18;
+  color: #ffd477;
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: left;
+
+  > span {
+    font-size: 15px;
+  }
+}
+
+/* PULSANTE INIZIO CARRIERA */
+
+.start-career-button {
+  flex-shrink: 0;
+  min-height: 48px;
+  margin-top: 3px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #43baff;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #1689df, #42b8ff);
+
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px #1689df30;
+
+  transition:
+    transform 0.18s ease,
+    filter 0.18s ease,
+    box-shadow 0.18s ease;
+
+  &:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 7px 24px #1689df45;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #8bd1ff;
+    outline-offset: 3px;
+  }
+}
+
+@media (max-width: 360px) {
+  .team-logo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .team-logo-option {
+    min-height: 88px;
+  }
+
+  .team-logo-heading h2 {
+    font-size: 17px;
+  }
+}
+
+/* STEMMA NEL PROFILO DEL CLUB */
+
+.club-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.club-logo.large img {
+  padding: 8px;
+}

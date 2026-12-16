@@ -1,0 +1,4487 @@
+[
+  {
+    "id": 1,
+    "name": "Mark Evans",
+    "team": "Raimon",
+    "position": "GK",
+    "attribute": "Montagna",
+    "pe": 191,
+    "pt": 184,
+    "stats": {
+      "attack": 72,
+      "physical": 72,
+      "control": 70,
+      "defense": 77,
+      "speed": 68,
+      "stamina": 69,
+      "grit": 79
+    },
+    "techniques": ["Mano di luce", "Tiro fulminante", "Mano del colosso", "Difesa tripla"],
+    "overall": 72
+  },
+  {
+    "id": 2,
+    "name": "Jack Wallside",
+    "team": "Raimon",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 206,
+    "pt": 165,
+    "stats": {
+      "attack": 62,
+      "physical": 68,
+      "control": 62,
+      "defense": 66,
+      "speed": 49,
+      "stamina": 54,
+      "grit": 54
+    },
+    "techniques": ["Muro di roccia", "Super armadillo", "Effetto talpa", "Mega colpo"],
+    "overall": 62
+  },
+  {
+    "id": 3,
+    "name": "Jim Wraith",
+    "team": "Raimon",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 195,
+    "pt": 140,
+    "stats": {
+      "attack": 58,
+      "physical": 53,
+      "control": 75,
+      "defense": 59,
+      "speed": 53,
+      "stamina": 62,
+      "grit": 60
+    },
+    "techniques": ["Difesa a spirale", "Spezzaginocchia", "Ninja dribbling", "Ombra avvolgente"],
+    "overall": 60
+  },
+  {
+    "id": 4,
+    "name": "Bobby Shearer",
+    "team": "Raimon",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 202,
+    "pt": 176,
+    "stats": {
+      "attack": 76,
+      "physical": 61,
+      "control": 72,
+      "defense": 76,
+      "speed": 60,
+      "stamina": 72,
+      "grit": 72
+    },
+    "techniques": ["Scivolata micidiale", "Lama d'energia", "Tornado inverso", "Freccia turbinosa"],
+    "overall": 70
+  },
+  {
+    "id": 5,
+    "name": "Tod Ironside",
+    "team": "Raimon",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 184,
+    "pt": 161,
+    "stats": {
+      "attack": 54,
+      "physical": 55,
+      "control": 53,
+      "defense": 56,
+      "speed": 59,
+      "stamina": 56,
+      "grit": 65
+    },
+    "techniques": ["Clown equilibrista", "Tiro della cometa", "Scimmia volante", "Pallone rotante"],
+    "overall": 57
+  },
+  {
+    "id": 6,
+    "name": "Nathan Swift",
+    "team": "Raimon",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 169,
+    "pt": 156,
+    "stats": {
+      "attack": 64,
+      "physical": 58,
+      "control": 68,
+      "defense": 54,
+      "speed": 76,
+      "stamina": 58,
+      "grit": 56
+    },
+    "techniques": ["Scatto repentino", "Tackle fulmineo", "Ali di fuoco", "Illusione ottica"],
+    "overall": 62
+  },
+  {
+    "id": 7,
+    "name": "Steve Grim",
+    "team": "Raimon",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 154,
+    "pt": 144,
+    "stats": {
+      "attack": 62,
+      "physical": 64,
+      "control": 71,
+      "defense": 64,
+      "speed": 71,
+      "stamina": 71,
+      "grit": 71
+    },
+    "techniques": ["Rovesciata volante", "Fulmine zig-zag", "Ciclone", "Tiro congelante"],
+    "overall": 67
+  },
+  {
+    "id": 8,
+    "name": "Tim Saunders",
+    "team": "Raimon",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 156,
+    "pt": 149,
+    "stats": {
+      "attack": 63,
+      "physical": 76,
+      "control": 61,
+      "defense": 60,
+      "speed": 55,
+      "stamina": 48,
+      "grit": 58
+    },
+    "techniques": [
+      "Vortice implacabile",
+      "Colpo del kung-fu",
+      "Illusione ottica",
+      "Colpo ripetuto"
+    ],
+    "overall": 60
+  },
+  {
+    "id": 9,
+    "name": "Sam Kincaid",
+    "team": "Raimon",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 167,
+    "pt": 136,
+    "stats": {
+      "attack": 71,
+      "physical": 57,
+      "control": 56,
+      "defense": 56,
+      "speed": 52,
+      "stamina": 56,
+      "grit": 76
+    },
+    "techniques": ["Tiro fulminante", "Tempesta di polvere", "Trasformazione", "Calcio gemello"],
+    "overall": 60
+  },
+  {
+    "id": 10,
+    "name": "Jude Sharp",
+    "team": "Raimon",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 191,
+    "pt": 180,
+    "stats": {
+      "attack": 63,
+      "physical": 79,
+      "control": 79,
+      "defense": 79,
+      "speed": 76,
+      "stamina": 76,
+      "grit": 68
+    },
+    "techniques": ["Taglio roteante", "Grande illusione", "Calcio gemello", "Ariete Inazuma"],
+    "overall": 74
+  },
+  {
+    "id": 11,
+    "name": "Maxwell Carson",
+    "team": "Raimon",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 156,
+    "pt": 160,
+    "stats": {
+      "attack": 60,
+      "physical": 56,
+      "control": 78,
+      "defense": 64,
+      "speed": 60,
+      "stamina": 56,
+      "grit": 62
+    },
+    "techniques": ["Tackle fulmineo", "Colpo a spirale", "Grande illusione", "Tornado inverso"],
+    "overall": 62
+  },
+  {
+    "id": 12,
+    "name": "Kevin Dragonfly",
+    "team": "Raimon",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 195,
+    "pt": 144,
+    "stats": {
+      "attack": 71,
+      "physical": 60,
+      "control": 59,
+      "defense": 61,
+      "speed": 60,
+      "stamina": 64,
+      "grit": 70
+    },
+    "techniques": ["Dragon Crash", "Dragon Tornado", "Fulmine zig-zag", "Ruota Infuocata"],
+    "overall": 63
+  },
+  {
+    "id": 13,
+    "name": "Axel Blaze",
+    "team": "Raimon",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 200,
+    "pt": 176,
+    "stats": {
+      "attack": 79,
+      "physical": 66,
+      "control": 76,
+      "defense": 64,
+      "speed": 72,
+      "stamina": 68,
+      "grit": 60
+    },
+    "techniques": [
+      "Tornado di fuoco",
+      "Dribbling rovente",
+      "Trampolino Inazuma",
+      "Tackle fulmineo"
+    ],
+    "overall": 69
+  },
+  {
+    "id": 14,
+    "name": "William Glass",
+    "team": "Raimon",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 147,
+    "pt": 168,
+    "stats": {
+      "attack": 56,
+      "physical": 51,
+      "control": 68,
+      "defense": 57,
+      "speed": 56,
+      "stamina": 53,
+      "grit": 60
+    },
+    "techniques": ["Scan difensivo", "Scan offensivo", "Freccia saettante", "Clown equilibrista"],
+    "overall": 57
+  },
+  {
+    "id": 15,
+    "name": "Mask",
+    "team": "Occult",
+    "position": "GK",
+    "attribute": "Vento",
+    "pe": 165,
+    "pt": 156,
+    "stats": {
+      "attack": 58,
+      "physical": 56,
+      "control": 70,
+      "defense": 68,
+      "speed": 56,
+      "stamina": 60,
+      "grit": 68
+    },
+    "techniques": [
+      "Mannaia micidiale",
+      "Vortice magnetico",
+      "Lama d'energia",
+      "Ciclone incrociato"
+    ],
+    "overall": 62
+  },
+  {
+    "id": 16,
+    "name": "Zombi",
+    "team": "Occult",
+    "position": "GK",
+    "attribute": "Montagna",
+    "pe": 200,
+    "pt": 156,
+    "stats": {
+      "attack": 47,
+      "physical": 46,
+      "control": 50,
+      "defense": 40,
+      "speed": 51,
+      "stamina": 74,
+      "grit": 56
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Doppione",
+      "Tiro dimensionale",
+      "Toro travolgente"
+    ],
+    "overall": 52
+  },
+  {
+    "id": 17,
+    "name": "Stige",
+    "team": "Occult",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 140,
+    "pt": 137,
+    "stats": {
+      "attack": 60,
+      "physical": 53,
+      "control": 60,
+      "defense": 52,
+      "speed": 63,
+      "stamina": 65,
+      "grit": 58
+    },
+    "techniques": ["Palude di mani", "Tiro dimensionale", "Viluppo d'ombre", "Tiro fantasma"],
+    "overall": 59
+  },
+  {
+    "id": 18,
+    "name": "Franky",
+    "team": "Occult",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 151,
+    "pt": 156,
+    "stats": {
+      "attack": 55,
+      "physical": 59,
+      "control": 47,
+      "defense": 70,
+      "speed": 52,
+      "stamina": 61,
+      "grit": 48
+    },
+    "techniques": ["Pugno di fuoco", "Pugno propulsore", "Raffica esplosiva", "Colpo respingente"],
+    "overall": 56
+  },
+  {
+    "id": 19,
+    "name": "Smorto",
+    "team": "Occult",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 187,
+    "pt": 132,
+    "stats": {
+      "attack": 52,
+      "physical": 58,
+      "control": 56,
+      "defense": 61,
+      "speed": 56,
+      "stamina": 79,
+      "grit": 53
+    },
+    "techniques": ["Doppione", "Tiro fantasma", "Viluppo d'ombre", "Ombra avvolgente"],
+    "overall": 59
+  },
+  {
+    "id": 20,
+    "name": "Ripugno",
+    "team": "Occult",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 151,
+    "pt": 152,
+    "stats": {
+      "attack": 52,
+      "physical": 54,
+      "control": 57,
+      "defense": 57,
+      "speed": 60,
+      "stamina": 54,
+      "grit": 63
+    },
+    "techniques": ["Doppione", "Trucco magico", "Palude di mani", "Trasformazione"],
+    "overall": 57
+  },
+  {
+    "id": 21,
+    "name": "Jiangshi",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 145,
+    "pt": 136,
+    "stats": {
+      "attack": 55,
+      "physical": 62,
+      "control": 60,
+      "defense": 52,
+      "speed": 56,
+      "stamina": 61,
+      "grit": 62
+    },
+    "techniques": ["Palude di mani", "Viluppo d'ombre", "Trucco magico", "Vortice magnetico"],
+    "overall": 58
+  },
+  {
+    "id": 22,
+    "name": "Mummy",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 187,
+    "pt": 137,
+    "stats": {
+      "attack": 54,
+      "physical": 52,
+      "control": 60,
+      "defense": 52,
+      "speed": 62,
+      "stamina": 75,
+      "grit": 61
+    },
+    "techniques": ["Palude di mani", "Nebbia velenosa", "Ragnatela", "Vortice magnetico"],
+    "overall": 59
+  },
+  {
+    "id": 23,
+    "name": "Tomb",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 180,
+    "pt": 144,
+    "stats": {
+      "attack": 57,
+      "physical": 65,
+      "control": 60,
+      "defense": 52,
+      "speed": 71,
+      "stamina": 56,
+      "grit": 55
+    },
+    "techniques": ["Viluppo d'ombre", "Ombra avvolgente", "Tiro fantasma", "Furia dei venti"],
+    "overall": 59
+  },
+  {
+    "id": 24,
+    "name": "Lupone",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 211,
+    "pt": 153,
+    "stats": {
+      "attack": 61,
+      "physical": 70,
+      "control": 77,
+      "defense": 52,
+      "speed": 79,
+      "stamina": 69,
+      "grit": 67
+    },
+    "techniques": ["Trucco magico", "Tiro fantasma", "Salto avvitato", "Artiglio selvaggio"],
+    "overall": 68
+  },
+  {
+    "id": 25,
+    "name": "Ecto",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 143,
+    "pt": 100,
+    "stats": {
+      "attack": 55,
+      "physical": 50,
+      "control": 54,
+      "defense": 44,
+      "speed": 48,
+      "stamina": 56,
+      "grit": 54
+    },
+    "techniques": ["Palude di mani", "Ruota infuocata", "Toro travolgente", "Vortice magnetico"],
+    "overall": 52
+  },
+  {
+    "id": 26,
+    "name": "Sanguin",
+    "team": "Occult",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 184,
+    "pt": 152,
+    "stats": {
+      "attack": 68,
+      "physical": 52,
+      "control": 52,
+      "defense": 51,
+      "speed": 56,
+      "stamina": 62,
+      "grit": 60
+    },
+    "techniques": ["Tiro fantasma", "Trucco magico", "Nebbia velenosa", "Ruota infuocata"],
+    "overall": 57
+  },
+  {
+    "id": 27,
+    "name": "Dollman",
+    "team": "Occult",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 129,
+    "pt": 104,
+    "stats": {
+      "attack": 52,
+      "physical": 53,
+      "control": 45,
+      "defense": 48,
+      "speed": 49,
+      "stamina": 53,
+      "grit": 55
+    },
+    "techniques": ["Tiro fantasma", "Viluppo d'ombre", "Doppione", "Pugno propulsore"],
+    "overall": 51
+  },
+  {
+    "id": 28,
+    "name": "Noir",
+    "team": "Occult",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 121,
+    "pt": 120,
+    "stats": {
+      "attack": 52,
+      "physical": 45,
+      "control": 48,
+      "defense": 52,
+      "speed": 52,
+      "stamina": 58,
+      "grit": 45
+    },
+    "techniques": ["Viluppo d'ombre", "Tiro psichico", "Doppione", "Zona micidiale"],
+    "overall": 50
+  },
+  {
+    "id": 29,
+    "name": "Alien",
+    "team": "Occult",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 149,
+    "pt": 112,
+    "stats": {
+      "attack": 48,
+      "physical": 51,
+      "control": 51,
+      "defense": 50,
+      "speed": 48,
+      "stamina": 55,
+      "grit": 44
+    },
+    "techniques": ["Tiro della cometa", "Tiro psichico", "Colpo del kung fu", "Palude di mani"],
+    "overall": 50
+  },
+  {
+    "id": 30,
+    "name": "Talisman",
+    "team": "Occult",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 171,
+    "pt": 165,
+    "stats": {
+      "attack": 62,
+      "physical": 64,
+      "control": 56,
+      "defense": 48,
+      "speed": 60,
+      "stamina": 62,
+      "grit": 63
+    },
+    "techniques": ["Tiro dimensionale", "Tiro fantasma", "Tiro congelante", "Furia dei venti"],
+    "overall": 59
+  },
+  {
+    "id": 31,
+    "name": "Cinghial",
+    "team": "Wild",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 217,
+    "pt": 100,
+    "stats": {
+      "attack": 68,
+      "physical": 44,
+      "control": 44,
+      "defense": 69,
+      "speed": 60,
+      "stamina": 62,
+      "grit": 69
+    },
+    "techniques": ["Artiglio selvaggio", "Terremoto", "Raffica esplosiva", "Super armadillo"],
+    "overall": 59
+  },
+  {
+    "id": 32,
+    "name": "Bullford",
+    "team": "Wild",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 171,
+    "pt": 174,
+    "stats": {
+      "attack": 41,
+      "physical": 68,
+      "control": 48,
+      "defense": 77,
+      "speed": 31,
+      "stamina": 51,
+      "grit": 64
+    },
+    "techniques": [
+      "Toro travolgente",
+      "Mega parata di forza",
+      "Artiglio selvaggio",
+      "Blocco difensivo insuperabile"
+    ],
+    "overall": 54
+  },
+  {
+    "id": 33,
+    "name": "Rospo",
+    "team": "Wild",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 167,
+    "pt": 109,
+    "stats": {
+      "attack": 48,
+      "physical": 52,
+      "control": 48,
+      "defense": 48,
+      "speed": 54,
+      "stamina": 57,
+      "grit": 50
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Scatto bruciante",
+      "Trasformazione",
+      "Rovesciata volante"
+    ],
+    "overall": 51
+  },
+  {
+    "id": 34,
+    "name": "Fishman",
+    "team": "Wild",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 167,
+    "pt": 113,
+    "stats": {
+      "attack": 52,
+      "physical": 64,
+      "control": 51,
+      "defense": 51,
+      "speed": 51,
+      "stamina": 62,
+      "grit": 51
+    },
+    "techniques": ["Tackle fulmineo", "Taglio roteante", "Clown equilibrista", "Pallone rotante"],
+    "overall": 55
+  },
+  {
+    "id": 35,
+    "name": "Orsetto",
+    "team": "Wild",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 123,
+    "pt": 121,
+    "stats": {
+      "attack": 53,
+      "physical": 53,
+      "control": 53,
+      "defense": 44,
+      "speed": 51,
+      "stamina": 44,
+      "grit": 47
+    },
+    "techniques": ["Super armadillo", "Tiro fulminante", "Toro travolgente", "Spezzaginocchia"],
+    "overall": 49
+  },
+  {
+    "id": 36,
+    "name": "Leon",
+    "team": "Wild",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 195,
+    "pt": 113,
+    "stats": {
+      "attack": 78,
+      "physical": 52,
+      "control": 47,
+      "defense": 64,
+      "speed": 55,
+      "stamina": 69,
+      "grit": 68
+    },
+    "techniques": ["Super armadillo", "Toro travolgente", "Colpo respingente", "Pallone rotante"],
+    "overall": 62
+  },
+  {
+    "id": 37,
+    "name": "Scimpa",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 184,
+    "pt": 100,
+    "stats": {
+      "attack": 54,
+      "physical": 64,
+      "control": 51,
+      "defense": 48,
+      "speed": 53,
+      "stamina": 52,
+      "grit": 54
+    },
+    "techniques": ["Scimmia volante", "Calcio di Tarzan", "Difesa a spirale", "Salto avvitato"],
+    "overall": 54
+  },
+  {
+    "id": 38,
+    "name": "Chamaleon",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 176,
+    "pt": 101,
+    "stats": {
+      "attack": 44,
+      "physical": 45,
+      "control": 45,
+      "defense": 55,
+      "speed": 53,
+      "stamina": 60,
+      "grit": 48
+    },
+    "techniques": ["Tackle fulmineo", "Ninja dribbling", "Spezzaginocchia", "Tiro dimensionale"],
+    "overall": 50
+  },
+  {
+    "id": 39,
+    "name": "Mouseman",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 158,
+    "pt": 112,
+    "stats": {
+      "attack": 42,
+      "physical": 50,
+      "control": 52,
+      "defense": 44,
+      "speed": 79,
+      "stamina": 54,
+      "grit": 45
+    },
+    "techniques": ["Trasformazione", "Tempesta di polvere", "Tiro dimensionale", "Ninja dribbling"],
+    "overall": 52
+  },
+  {
+    "id": 40,
+    "name": "Koala",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 132,
+    "pt": 112,
+    "stats": {
+      "attack": 52,
+      "physical": 45,
+      "control": 53,
+      "defense": 51,
+      "speed": 48,
+      "stamina": 46,
+      "grit": 49
+    },
+    "techniques": ["Calcio di Tarzan", "Scimmia volante", "Pallone rotante", "Grande illusione"],
+    "overall": 49
+  },
+  {
+    "id": 41,
+    "name": "Pennut",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 189,
+    "pt": 101,
+    "stats": {
+      "attack": 44,
+      "physical": 52,
+      "control": 56,
+      "defense": 46,
+      "speed": 64,
+      "stamina": 67,
+      "grit": 54
+    },
+    "techniques": ["Scatto bruciante", "Tiro del rapace", "Furia dei venti", "Turbo aliante"],
+    "overall": 55
+  },
+  {
+    "id": 42,
+    "name": "Falco",
+    "team": "Wild",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 193,
+    "pt": 148,
+    "stats": {
+      "attack": 61,
+      "physical": 68,
+      "control": 62,
+      "defense": 52,
+      "speed": 68,
+      "stamina": 71,
+      "grit": 68
+    },
+    "techniques": ["Colpo del condor", "Tiro del rapace", "Grande illusione", "Turbo aliante"],
+    "overall": 64
+  },
+  {
+    "id": 43,
+    "name": "Panda",
+    "team": "Wild",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 123,
+    "pt": 132,
+    "stats": {
+      "attack": 52,
+      "physical": 51,
+      "control": 48,
+      "defense": 52,
+      "speed": 52,
+      "stamina": 51,
+      "grit": 46
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Clown equilibrista",
+      "Colpo del kung fu",
+      "Calcio stordente"
+    ],
+    "overall": 50
+  },
+  {
+    "id": 44,
+    "name": "Pardo",
+    "team": "Wild",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 195,
+    "pt": 133,
+    "stats": {
+      "attack": 63,
+      "physical": 47,
+      "control": 69,
+      "defense": 55,
+      "speed": 79,
+      "stamina": 42,
+      "grit": 47
+    },
+    "techniques": ["Calcio di Tarzan", "Scatto bruciante", "Tiro dinamite", "Colpo ripetuto"],
+    "overall": 57
+  },
+  {
+    "id": 45,
+    "name": "Gorilla",
+    "team": "Wild",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 191,
+    "pt": 108,
+    "stats": {
+      "attack": 78,
+      "physical": 66,
+      "control": 49,
+      "defense": 64,
+      "speed": 54,
+      "stamina": 52,
+      "grit": 67
+    },
+    "techniques": [
+      "Calcio di Tarzan",
+      "Super armadillo",
+      "Tempesta di polvere",
+      "Colpo del battitore"
+    ],
+    "overall": 61
+  },
+  {
+    "id": 46,
+    "name": "Serpe",
+    "team": "Wild",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 184,
+    "pt": 112,
+    "stats": {
+      "attack": 55,
+      "physical": 63,
+      "control": 62,
+      "defense": 49,
+      "speed": 55,
+      "stamina": 65,
+      "grit": 45
+    },
+    "techniques": ["Tiro del serpente", "Fulmine zig-zag", "Tiro incrociato", "Ragnatela"],
+    "overall": 56
+  },
+  {
+    "id": 47,
+    "name": "Feldt",
+    "team": "Brainwashing",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 206,
+    "pt": 177,
+    "stats": {
+      "attack": 75,
+      "physical": 69,
+      "control": 68,
+      "defense": 76,
+      "speed": 75,
+      "stamina": 78,
+      "grit": 76
+    },
+    "techniques": ["Barriera magnetica", "Pugno propulsore", "Raffica esplosiva", "Scan difensivo"],
+    "overall": 74
+  },
+  {
+    "id": 48,
+    "name": "Under",
+    "team": "Brainwashing",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 121,
+    "pt": 115,
+    "stats": {
+      "attack": 44,
+      "physical": 40,
+      "control": 40,
+      "defense": 69,
+      "speed": 48,
+      "stamina": 42,
+      "grit": 70
+    },
+    "techniques": ["Scan offensivo", "Tiro psichico", "Scan difensivo", "Tornado inverso"],
+    "overall": 50
+  },
+  {
+    "id": 49,
+    "name": "Waters",
+    "team": "Brainwashing",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 151,
+    "pt": 101,
+    "stats": {
+      "attack": 52,
+      "physical": 48,
+      "control": 51,
+      "defense": 52,
+      "speed": 45,
+      "stamina": 54,
+      "grit": 45
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Scan difensivo",
+      "Saetta spiovente",
+      "Muro di roccia"
+    ],
+    "overall": 50
+  },
+  {
+    "id": 50,
+    "name": "Good",
+    "team": "Brainwashing",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 134,
+    "pt": 117,
+    "stats": {
+      "attack": 44,
+      "physical": 44,
+      "control": 48,
+      "defense": 55,
+      "speed": 44,
+      "stamina": 48,
+      "grit": 45
+    },
+    "techniques": ["Scan difensivo", "Scan offensivo", "Tiro psichico", "Terremoto"],
+    "overall": 47
+  },
+  {
+    "id": 51,
+    "name": "Stronger",
+    "team": "Brainwashing",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 145,
+    "pt": 121,
+    "stats": {
+      "attack": 44,
+      "physical": 46,
+      "control": 46,
+      "defense": 52,
+      "speed": 47,
+      "stamina": 52,
+      "grit": 52
+    },
+    "techniques": ["Scan difensivo", "Scan offensivo", "Tiro psichico", "Colpo del kung fu"],
+    "overall": 48
+  },
+  {
+    "id": 52,
+    "name": "Marel",
+    "team": "Brainwashing",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 143,
+    "pt": 108,
+    "stats": {
+      "attack": 44,
+      "physical": 53,
+      "control": 52,
+      "defense": 48,
+      "speed": 49,
+      "stamina": 50,
+      "grit": 51
+    },
+    "techniques": ["Scan difensivo", "Tiro dinamite", "Scan offensivo", "Ruota infuocata"],
+    "overall": 50
+  },
+  {
+    "id": 53,
+    "name": "Leading",
+    "team": "Brainwashing",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 140,
+    "pt": 112,
+    "stats": {
+      "attack": 52,
+      "physical": 52,
+      "control": 44,
+      "defense": 47,
+      "speed": 50,
+      "stamina": 52,
+      "grit": 48
+    },
+    "techniques": ["Scan difensivo", "Spezzaginocchia", "Scan offensivo", "Saetta spiovente"],
+    "overall": 49
+  },
+  {
+    "id": 54,
+    "name": "Stiller",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 134,
+    "pt": 117,
+    "stats": {
+      "attack": 53,
+      "physical": 45,
+      "control": 47,
+      "defense": 52,
+      "speed": 44,
+      "stamina": 46,
+      "grit": 53
+    },
+    "techniques": ["Scan offensivo", "Attacco meteorite", "Tackle fulmineo", "Tiro congelante"],
+    "overall": 49
+  },
+  {
+    "id": 55,
+    "name": "Oughtry",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 127,
+    "pt": 113,
+    "stats": {
+      "attack": 55,
+      "physical": 52,
+      "control": 45,
+      "defense": 45,
+      "speed": 46,
+      "stamina": 44,
+      "grit": 48
+    },
+    "techniques": ["Tiro psichico", "Scatto repentino", "Scan difensivo", "Saetta spiovente"],
+    "overall": 48
+  },
+  {
+    "id": 56,
+    "name": "Tell",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 145,
+    "pt": 109,
+    "stats": {
+      "attack": 44,
+      "physical": 53,
+      "control": 48,
+      "defense": 46,
+      "speed": 45,
+      "stamina": 44,
+      "grit": 47
+    },
+    "techniques": ["Scan offensivo", "Tiro psichico", "Scan difensivo", "Ombra avvolgente"],
+    "overall": 47
+  },
+  {
+    "id": 57,
+    "name": "Rock",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 149,
+    "pt": 112,
+    "stats": {
+      "attack": 51,
+      "physical": 46,
+      "control": 46,
+      "defense": 48,
+      "speed": 48,
+      "stamina": 47,
+      "grit": 52
+    },
+    "techniques": ["Calcio stordente", "Saetta spiovente", "Scan difensivo", "Meteora rimbalzante"],
+    "overall": 48
+  },
+  {
+    "id": 58,
+    "name": "Kind",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 134,
+    "pt": 109,
+    "stats": {
+      "attack": 49,
+      "physical": 53,
+      "control": 48,
+      "defense": 51,
+      "speed": 48,
+      "stamina": 53,
+      "grit": 46
+    },
+    "techniques": ["Scan difensivo", "Tiro psichico", "Scan offensivo", "Calcio gemello"],
+    "overall": 50
+  },
+  {
+    "id": 59,
+    "name": "Buster",
+    "team": "Brainwashing",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 125,
+    "pt": 113,
+    "stats": {
+      "attack": 55,
+      "physical": 46,
+      "control": 52,
+      "defense": 49,
+      "speed": 48,
+      "stamina": 50,
+      "grit": 49
+    },
+    "techniques": ["Scan offensivo", "Tiro dinamite", "Scan difensivo", "Meteora rimbalzante"],
+    "overall": 50
+  },
+  {
+    "id": 60,
+    "name": "Mooney",
+    "team": "Brainwashing",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 138,
+    "pt": 101,
+    "stats": {
+      "attack": 53,
+      "physical": 49,
+      "control": 54,
+      "defense": 50,
+      "speed": 55,
+      "stamina": 53,
+      "grit": 46
+    },
+    "techniques": [
+      "Saetta spiovente",
+      "Scivolata micidiale",
+      "Calcio stordente",
+      "Colpo del battitore"
+    ],
+    "overall": 51
+  },
+  {
+    "id": 61,
+    "name": "Seller",
+    "team": "Brainwashing",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 132,
+    "pt": 113,
+    "stats": {
+      "attack": 55,
+      "physical": 50,
+      "control": 50,
+      "defense": 49,
+      "speed": 55,
+      "stamina": 45,
+      "grit": 46
+    },
+    "techniques": ["Tiro psichico", "Scan offensivo", "Scan difensivo", "Tornado di fuoco"],
+    "overall": 50
+  },
+  {
+    "id": 62,
+    "name": "Turner",
+    "team": "Brainwashing",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 121,
+    "pt": 108,
+    "stats": {
+      "attack": 48,
+      "physical": 48,
+      "control": 52,
+      "defense": 52,
+      "speed": 44,
+      "stamina": 50,
+      "grit": 45
+    },
+    "techniques": ["Saetta spiovente", "Scan offensivo", "Tornado di fuoco", "Scan difensivo"],
+    "overall": 48
+  },
+  {
+    "id": 63,
+    "name": "Idol",
+    "team": "Otaku",
+    "position": "GK",
+    "attribute": "Montagna",
+    "pe": 165,
+    "pt": 161,
+    "stats": {
+      "attack": 60,
+      "physical": 58,
+      "control": 54,
+      "defense": 55,
+      "speed": 58,
+      "stamina": 45,
+      "grit": 67
+    },
+    "techniques": ["Panciata otaku", "Pugno a pressa", "Mega parata di forza", "Pugno di fuoco"],
+    "overall": 57
+  },
+  {
+    "id": 64,
+    "name": "Eldorado",
+    "team": "Otaku",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 158,
+    "pt": 144,
+    "stats": {
+      "attack": 49,
+      "physical": 63,
+      "control": 61,
+      "defense": 69,
+      "speed": 43,
+      "stamina": 28,
+      "grit": 49
+    },
+    "techniques": ["Tiro roteante", "Dragon Crash", "Toro travolgente", "Calcio stordente"],
+    "overall": 52
+  },
+  {
+    "id": 65,
+    "name": "Train",
+    "team": "Otaku",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 149,
+    "pt": 152,
+    "stats": {
+      "attack": 61,
+      "physical": 60,
+      "control": 53,
+      "defense": 56,
+      "speed": 52,
+      "stamina": 41,
+      "grit": 54
+    },
+    "techniques": ["Trasformazione", "Tiro psichico", "Fulmine zig-zag", "Colpo del battitore"],
+    "overall": 54
+  },
+  {
+    "id": 66,
+    "name": "Vox",
+    "team": "Otaku",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 162,
+    "pt": 144,
+    "stats": {
+      "attack": 48,
+      "physical": 55,
+      "control": 57,
+      "defense": 51,
+      "speed": 44,
+      "stamina": 50,
+      "grit": 47
+    },
+    "techniques": ["Trasformazione", "Scatto repentino", "Scan difensivo", "Ciclone"],
+    "overall": 50
+  },
+  {
+    "id": 67,
+    "name": "Cosplay",
+    "team": "Otaku",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 149,
+    "pt": 152,
+    "stats": {
+      "attack": 59,
+      "physical": 52,
+      "control": 56,
+      "defense": 58,
+      "speed": 56,
+      "stamina": 40,
+      "grit": 62
+    },
+    "techniques": ["Colpo del battitore", "Trasformazione", "Terremoto", "Panciata otaku"],
+    "overall": 55
+  },
+  {
+    "id": 68,
+    "name": "Formby",
+    "team": "Otaku",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 158,
+    "pt": 137,
+    "stats": {
+      "attack": 54,
+      "physical": 58,
+      "control": 61,
+      "defense": 45,
+      "speed": 46,
+      "stamina": 48,
+      "grit": 51
+    },
+    "techniques": ["Doppione", "Mega parata di forza", "Ragnatela", "Pugno propulsore"],
+    "overall": 52
+  },
+  {
+    "id": 69,
+    "name": "Net",
+    "team": "Otaku",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 143,
+    "pt": 141,
+    "stats": {
+      "attack": 44,
+      "physical": 62,
+      "control": 54,
+      "defense": 48,
+      "speed": 44,
+      "stamina": 51,
+      "grit": 49
+    },
+    "techniques": ["Scan difensivo", "Viluppo d'ombre", "Dribbling rovente", "Tiro incrociato"],
+    "overall": 50
+  },
+  {
+    "id": 70,
+    "name": "Hero",
+    "team": "Otaku",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 158,
+    "pt": 132,
+    "stats": {
+      "attack": 62,
+      "physical": 62,
+      "control": 61,
+      "defense": 55,
+      "speed": 56,
+      "stamina": 50,
+      "grit": 71
+    },
+    "techniques": ["Trasformazione", "Calcio stordente", "Tiro della cometa", "Tiro dinamite"],
+    "overall": 60
+  },
+  {
+    "id": 71,
+    "name": "Signalman",
+    "team": "Otaku",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 151,
+    "pt": 137,
+    "stats": {
+      "attack": 54,
+      "physical": 56,
+      "control": 55,
+      "defense": 52,
+      "speed": 53,
+      "stamina": 48,
+      "grit": 59
+    },
+    "techniques": [
+      "Tempesta di polvere",
+      "Difesa a spirale",
+      "Taglio roteante",
+      "Saetta spiovente"
+    ],
+    "overall": 54
+  },
+  {
+    "id": 72,
+    "name": "Robot",
+    "team": "Otaku",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 167,
+    "pt": 137,
+    "stats": {
+      "attack": 60,
+      "physical": 60,
+      "control": 52,
+      "defense": 58,
+      "speed": 54,
+      "stamina": 41,
+      "grit": 66
+    },
+    "techniques": [
+      "Tempesta di polvere",
+      "Colpo del battitore",
+      "Difesa a spirale",
+      "Tiro dai cento calci"
+    ],
+    "overall": 56
+  },
+  {
+    "id": 73,
+    "name": "Nobel",
+    "team": "Otaku",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 154,
+    "pt": 164,
+    "stats": {
+      "attack": 60,
+      "physical": 55,
+      "control": 56,
+      "defense": 58,
+      "speed": 61,
+      "stamina": 44,
+      "grit": 61
+    },
+    "techniques": [
+      "Trasformazione",
+      "Colpo del battitore",
+      "Scatto bruciante",
+      "Tempesta di polvere"
+    ],
+    "overall": 56
+  },
+  {
+    "id": 74,
+    "name": "Online",
+    "team": "Otaku",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 158,
+    "pt": 133,
+    "stats": {
+      "attack": 54,
+      "physical": 56,
+      "control": 56,
+      "defense": 62,
+      "speed": 55,
+      "stamina": 44,
+      "grit": 60
+    },
+    "techniques": ["Tempesta di polvere", "Palude di mani", "Scan difensivo", "Scan offensivo"],
+    "overall": 55
+  },
+  {
+    "id": 75,
+    "name": "Custom",
+    "team": "Otaku",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 171,
+    "pt": 152,
+    "stats": {
+      "attack": 58,
+      "physical": 62,
+      "control": 52,
+      "defense": 61,
+      "speed": 54,
+      "stamina": 47,
+      "grit": 59
+    },
+    "techniques": ["Calcio stordente", "Tempesta di polvere", "Ciclone", "Tiro congelante"],
+    "overall": 56
+  },
+  {
+    "id": 76,
+    "name": "Gamer",
+    "team": "Otaku",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 173,
+    "pt": 137,
+    "stats": {
+      "attack": 58,
+      "physical": 60,
+      "control": 59,
+      "defense": 52,
+      "speed": 55,
+      "stamina": 45,
+      "grit": 69
+    },
+    "techniques": [
+      "Colpo del battitore",
+      "Tempesta di polvere",
+      "Trasformazione",
+      "Lampo abbagliante"
+    ],
+    "overall": 57
+  },
+  {
+    "id": 77,
+    "name": "Artist",
+    "team": "Otaku",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 143,
+    "pt": 149,
+    "stats": {
+      "attack": 52,
+      "physical": 56,
+      "control": 58,
+      "defense": 63,
+      "speed": 53,
+      "stamina": 51,
+      "grit": 64
+    },
+    "techniques": ["Tempesta di polvere", "Colpo del battitore", "Doppione", "Lama d'energia"],
+    "overall": 57
+  },
+  {
+    "id": 78,
+    "name": "Arcade",
+    "team": "Otaku",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 147,
+    "pt": 152,
+    "stats": {
+      "attack": 57,
+      "physical": 57,
+      "control": 55,
+      "defense": 56,
+      "speed": 52,
+      "stamina": 47,
+      "grit": 60
+    },
+    "techniques": [
+      "Tiro della cometa",
+      "Tempesta di polvere",
+      "Tiro incrociato",
+      "Colpo del battitore"
+    ],
+    "overall": 55
+  },
+  {
+    "id": 79,
+    "name": "Joe King",
+    "team": "Royal Academy",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 200,
+    "pt": 153,
+    "stats": {
+      "attack": 72,
+      "physical": 75,
+      "control": 69,
+      "defense": 72,
+      "speed": 55,
+      "stamina": 74,
+      "grit": 60
+    },
+    "techniques": [
+      "Barriera di forza",
+      "Super Barriera di forza",
+      "Tiro del rapace",
+      "Taglio roteante"
+    ],
+    "overall": 68
+  },
+  {
+    "id": 80,
+    "name": "Bob Carlton",
+    "team": "Royal Academy",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 147,
+    "pt": 170,
+    "stats": {
+      "attack": 58,
+      "physical": 55,
+      "control": 63,
+      "defense": 54,
+      "speed": 45,
+      "stamina": 62,
+      "grit": 70
+    },
+    "techniques": ["Terremoto", "Scatto bruciante", "Saetta spiovente", "Pallone rotante"],
+    "overall": 58
+  },
+  {
+    "id": 81,
+    "name": "Peter Drent",
+    "team": "Royal Academy",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 165,
+    "pt": 144,
+    "stats": {
+      "attack": 71,
+      "physical": 54,
+      "control": 67,
+      "defense": 64,
+      "speed": 44,
+      "stamina": 59,
+      "grit": 62
+    },
+    "techniques": ["Grande illusione", "Terremoto", "Meteora rimbalzante", "Mega colpo"],
+    "overall": 60
+  },
+  {
+    "id": 82,
+    "name": "Ben Simmons",
+    "team": "Royal Academy",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 191,
+    "pt": 169,
+    "stats": {
+      "attack": 68,
+      "physical": 63,
+      "control": 72,
+      "defense": 60,
+      "speed": 69,
+      "stamina": 70,
+      "grit": 69
+    },
+    "techniques": ["Calcio stordente", "Ciclone", "Grande illusione", "Tiro incrociato"],
+    "overall": 67
+  },
+  {
+    "id": 83,
+    "name": "Gus Martin",
+    "team": "Royal Academy",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 189,
+    "pt": 149,
+    "stats": {
+      "attack": 76,
+      "physical": 67,
+      "control": 73,
+      "defense": 67,
+      "speed": 63,
+      "stamina": 66,
+      "grit": 63
+    },
+    "techniques": ["Scivolata micidiale", "Illusione ottica", "Scan difensivo", "Scan offensivo"],
+    "overall": 68
+  },
+  {
+    "id": 84,
+    "name": "Alan Master",
+    "team": "Royal Academy",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 165,
+    "pt": 168,
+    "stats": {
+      "attack": 64,
+      "physical": 64,
+      "control": 72,
+      "defense": 69,
+      "speed": 64,
+      "stamina": 62,
+      "grit": 66
+    },
+    "techniques": ["Scivolata micidiale", "Grande illusione", "Tiro dinamite", "Taglio roteante"],
+    "overall": 66
+  },
+  {
+    "id": 85,
+    "name": "John Bloom",
+    "team": "Royal Academy",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 195,
+    "pt": 153,
+    "stats": {
+      "attack": 61,
+      "physical": 71,
+      "control": 67,
+      "defense": 70,
+      "speed": 71,
+      "stamina": 54,
+      "grit": 62
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Calcio stordente",
+      "Tiro dai cento calci",
+      "Tiro congelante"
+    ],
+    "overall": 65
+  },
+  {
+    "id": 86,
+    "name": "Derek Swing",
+    "team": "Royal Academy",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 171,
+    "pt": 184,
+    "stats": {
+      "attack": 70,
+      "physical": 56,
+      "control": 76,
+      "defense": 59,
+      "speed": 69,
+      "stamina": 60,
+      "grit": 61
+    },
+    "techniques": ["Scivolata micidiale", "Illusione ottica", "Tiro congelante", "Zona micidiale"],
+    "overall": 64
+  },
+  {
+    "id": 87,
+    "name": "Herman Waldon",
+    "team": "Royal Academy",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 189,
+    "pt": 188,
+    "stats": {
+      "attack": 76,
+      "physical": 64,
+      "control": 72,
+      "defense": 79,
+      "speed": 70,
+      "stamina": 57,
+      "grit": 69
+    },
+    "techniques": ["Scivolata micidiale", "Calcio stordente", "Zona micidiale", "Ciclone"],
+    "overall": 70
+  },
+  {
+    "id": 88,
+    "name": "Barry Potts",
+    "team": "Royal Academy",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 171,
+    "pt": 136,
+    "stats": {
+      "attack": 53,
+      "physical": 52,
+      "control": 54,
+      "defense": 56,
+      "speed": 52,
+      "stamina": 60,
+      "grit": 44
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Vortice implacabile",
+      "Super armadillo",
+      "Colpo del kung fu"
+    ],
+    "overall": 53
+  },
+  {
+    "id": 89,
+    "name": "Cliff Tomlinson",
+    "team": "Royal Academy",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 149,
+    "pt": 157,
+    "stats": {
+      "attack": 53,
+      "physical": 60,
+      "control": 52,
+      "defense": 61,
+      "speed": 54,
+      "stamina": 52,
+      "grit": 53
+    },
+    "techniques": ["Tiro fulminante", "Scivolata micidiale", "Calcio stordente", "Calcio gemello"],
+    "overall": 55
+  },
+  {
+    "id": 90,
+    "name": "Steve Ingham",
+    "team": "Royal Academy",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 169,
+    "pt": 133,
+    "stats": {
+      "attack": 61,
+      "physical": 53,
+      "control": 57,
+      "defense": 52,
+      "speed": 47,
+      "stamina": 54,
+      "grit": 46
+    },
+    "techniques": ["Tiro dimensionale", "Palude di mani", "Tiro del rapace", "Tiro della cometa"],
+    "overall": 53
+  },
+  {
+    "id": 91,
+    "name": "Jim Lawrenson",
+    "team": "Royal Academy",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 167,
+    "pt": 137,
+    "stats": {
+      "attack": 54,
+      "physical": 57,
+      "control": 57,
+      "defense": 63,
+      "speed": 53,
+      "stamina": 56,
+      "grit": 55
+    },
+    "techniques": [
+      "Calcio stordente",
+      "Colpo a spirale",
+      "Tiro dai cento calci",
+      "Tiro del rapace"
+    ],
+    "overall": 56
+  },
+  {
+    "id": 92,
+    "name": "David Samford",
+    "team": "Royal Academy",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 193,
+    "pt": 193,
+    "stats": {
+      "attack": 70,
+      "physical": 60,
+      "control": 78,
+      "defense": 66,
+      "speed": 69,
+      "stamina": 67,
+      "grit": 71
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Illusione ottica",
+      "Pinguino Imperatore N.2",
+      "Freccia saettante"
+    ],
+    "overall": 69
+  },
+  {
+    "id": 93,
+    "name": "Daniel Hatch",
+    "team": "Royal Academy",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 184,
+    "pt": 133,
+    "stats": {
+      "attack": 75,
+      "physical": 69,
+      "control": 68,
+      "defense": 68,
+      "speed": 78,
+      "stamina": 60,
+      "grit": 64
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Tiro dai cento calci",
+      "Zona micidiale",
+      "Furia dei venti"
+    ],
+    "overall": 69
+  },
+  {
+    "id": 94,
+    "name": "Hood",
+    "team": "Shuriken",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 167,
+    "pt": 164,
+    "stats": {
+      "attack": 53,
+      "physical": 59,
+      "control": 44,
+      "defense": 64,
+      "speed": 52,
+      "stamina": 55,
+      "grit": 62
+    },
+    "techniques": ["Ciclone incrociato", "Illusione ottica", "Colpo ripetuto", "Vortice magnetico"],
+    "overall": 56
+  },
+  {
+    "id": 95,
+    "name": "Castle",
+    "team": "Shuriken",
+    "position": "GK",
+    "attribute": "Vento",
+    "pe": 156,
+    "pt": 132,
+    "stats": {
+      "attack": 53,
+      "physical": 60,
+      "control": 52,
+      "defense": 68,
+      "speed": 52,
+      "stamina": 52,
+      "grit": 52
+    },
+    "techniques": ["Difesa a spirale", "Palude di mani", "Barriera di forza", "Ciclone incrociato"],
+    "overall": 56
+  },
+  {
+    "id": 96,
+    "name": "Bandit",
+    "team": "Shuriken",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 151,
+    "pt": 149,
+    "stats": {
+      "attack": 54,
+      "physical": 53,
+      "control": 57,
+      "defense": 56,
+      "speed": 55,
+      "stamina": 58,
+      "grit": 63
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Ombra avvolgente",
+      "Trasformazione",
+      "Effetto talpa"
+    ],
+    "overall": 57
+  },
+  {
+    "id": 97,
+    "name": "Crackshot",
+    "team": "Shuriken",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 169,
+    "pt": 129,
+    "stats": {
+      "attack": 62,
+      "physical": 61,
+      "control": 56,
+      "defense": 60,
+      "speed": 55,
+      "stamina": 60,
+      "grit": 63
+    },
+    "techniques": [
+      "Ombra avvolgente",
+      "Illusione ottica",
+      "Tempesta di polvere",
+      "Tiro ninja a valanga"
+    ],
+    "overall": 60
+  },
+  {
+    "id": 98,
+    "name": "Hopper",
+    "team": "Shuriken",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 145,
+    "pt": 136,
+    "stats": {
+      "attack": 52,
+      "physical": 58,
+      "control": 62,
+      "defense": 62,
+      "speed": 55,
+      "stamina": 61,
+      "grit": 54
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Colpo del condor",
+      "Attacco meteorite",
+      "Salto avvitato"
+    ],
+    "overall": 58
+  },
+  {
+    "id": 99,
+    "name": "Hillfort",
+    "team": "Shuriken",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 147,
+    "pt": 141,
+    "stats": {
+      "attack": 55,
+      "physical": 62,
+      "control": 60,
+      "defense": 53,
+      "speed": 54,
+      "stamina": 63,
+      "grit": 61
+    },
+    "techniques": ["Ninja dribbling", "Ragnatela", "Ombra avvolgente", "Colpo ripetuto"],
+    "overall": 58
+  },
+  {
+    "id": 100,
+    "name": "Thunder",
+    "team": "Shuriken",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 145,
+    "pt": 153,
+    "stats": {
+      "attack": 63,
+      "physical": 60,
+      "control": 63,
+      "defense": 62,
+      "speed": 54,
+      "stamina": 57,
+      "grit": 60
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Nebbia velenosa",
+      "Ombra avvolgente",
+      "Ragnatela"
+    ],
+    "overall": 60
+  },
+  {
+    "id": 101,
+    "name": "Cleats",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 176,
+    "pt": 140,
+    "stats": {
+      "attack": 56,
+      "physical": 61,
+      "control": 53,
+      "defense": 56,
+      "speed": 69,
+      "stamina": 68,
+      "grit": 59
+    },
+    "techniques": ["Scimmia volante", "Tiro ninja a valanga", "Ninja dribbling", "Salto avvitato"],
+    "overall": 60
+  },
+  {
+    "id": 102,
+    "name": "Spook",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 165,
+    "pt": 132,
+    "stats": {
+      "attack": 56,
+      "physical": 56,
+      "control": 52,
+      "defense": 63,
+      "speed": 64,
+      "stamina": 55,
+      "grit": 62
+    },
+    "techniques": ["Doppione", "Ninja dribbling", "Ragnatela", "Ombra avvolgente"],
+    "overall": 58
+  },
+  {
+    "id": 103,
+    "name": "Trops",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 145,
+    "pt": 144,
+    "stats": {
+      "attack": 58,
+      "physical": 61,
+      "control": 69,
+      "defense": 55,
+      "speed": 59,
+      "stamina": 57,
+      "grit": 54
+    },
+    "techniques": ["Tiro del rapace", "Calcio gemello", "Falciata brutale", "Ruota infuocata"],
+    "overall": 59
+  },
+  {
+    "id": 104,
+    "name": "Star",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 156,
+    "pt": 133,
+    "stats": {
+      "attack": 53,
+      "physical": 63,
+      "control": 59,
+      "defense": 56,
+      "speed": 47,
+      "stamina": 65,
+      "grit": 60
+    },
+    "techniques": ["Illusione ottica", "Tiro fantasma", "Doppione", "Colpo ripetuto"],
+    "overall": 58
+  },
+  {
+    "id": 105,
+    "name": "Hattori",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 140,
+    "pt": 140,
+    "stats": {
+      "attack": 60,
+      "physical": 55,
+      "control": 59,
+      "defense": 44,
+      "speed": 60,
+      "stamina": 60,
+      "grit": 56
+    },
+    "techniques": ["Ninja dribbling", "Colpo ripetuto", "Scatto repentino", "Ombra avvolgente"],
+    "overall": 56
+  },
+  {
+    "id": 106,
+    "name": "Code",
+    "team": "Shuriken",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 176,
+    "pt": 152,
+    "stats": {
+      "attack": 60,
+      "physical": 56,
+      "control": 60,
+      "defense": 57,
+      "speed": 54,
+      "stamina": 68,
+      "grit": 61
+    },
+    "techniques": ["Ragnatela", "Ninja dribbling", "Furia dei venti", "Freccia turbinosa"],
+    "overall": 59
+  },
+  {
+    "id": 107,
+    "name": "Samurai",
+    "team": "Shuriken",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 160,
+    "pt": 176,
+    "stats": {
+      "attack": 60,
+      "physical": 60,
+      "control": 60,
+      "defense": 60,
+      "speed": 56,
+      "stamina": 60,
+      "grit": 53
+    },
+    "techniques": ["Colpo ripetuto", "Tackle fulmineo", "Ombra avvolgente", "Ali di fuoco"],
+    "overall": 58
+  },
+  {
+    "id": 108,
+    "name": "Ronin",
+    "team": "Shuriken",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 171,
+    "pt": 137,
+    "stats": {
+      "attack": 62,
+      "physical": 56,
+      "control": 56,
+      "defense": 53,
+      "speed": 60,
+      "stamina": 54,
+      "grit": 57
+    },
+    "techniques": ["Tiro dinamite", "Scatto repentino", "Colpo ripetuto", "Ninja dribbling"],
+    "overall": 57
+  },
+  {
+    "id": 109,
+    "name": "Cloak",
+    "team": "Shuriken",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 180,
+    "pt": 180,
+    "stats": {
+      "attack": 52,
+      "physical": 61,
+      "control": 61,
+      "defense": 54,
+      "speed": 60,
+      "stamina": 68,
+      "grit": 55
+    },
+    "techniques": ["Tiro ninja a valanga", "Nebbia velenosa", "Ninja dribbling", "Ali di fuoco"],
+    "overall": 59
+  },
+  {
+    "id": 110,
+    "name": "Greeny",
+    "team": "Farm",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 169,
+    "pt": 109,
+    "stats": {
+      "attack": 50,
+      "physical": 53,
+      "control": 60,
+      "defense": 73,
+      "speed": 53,
+      "stamina": 64,
+      "grit": 77
+    },
+    "techniques": [
+      "Maglio del guardiano",
+      "Vortice d'aria",
+      "Muraglia infinita",
+      "Spezzaginocchia"
+    ],
+    "overall": 61
+  },
+  {
+    "id": 111,
+    "name": "Mower",
+    "team": "Farm",
+    "position": "GK",
+    "attribute": "Montagna",
+    "pe": 189,
+    "pt": 164,
+    "stats": {
+      "attack": 46,
+      "physical": 56,
+      "control": 41,
+      "defense": 72,
+      "speed": 62,
+      "stamina": 61,
+      "grit": 60
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Spezzaginocchia",
+      "Super armadillo",
+      "Colpo del kung fu"
+    ],
+    "overall": 57
+  },
+  {
+    "id": 112,
+    "name": "Sherman",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 176,
+    "pt": 116,
+    "stats": {
+      "attack": 49,
+      "physical": 60,
+      "control": 62,
+      "defense": 79,
+      "speed": 52,
+      "stamina": 70,
+      "grit": 56
+    },
+    "techniques": ["Falciata brutale", "Tiro fulminante", "Spezzaginocchia", "Muraglia infinita"],
+    "overall": 61
+  },
+  {
+    "id": 113,
+    "name": "Hillvalley",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 187,
+    "pt": 108,
+    "stats": {
+      "attack": 40,
+      "physical": 56,
+      "control": 52,
+      "defense": 79,
+      "speed": 63,
+      "stamina": 66,
+      "grit": 53
+    },
+    "techniques": [
+      "Falciata brutale",
+      "Ruota infuocata",
+      "Blocco difensivo insuperabile",
+      "Muraglia infinita"
+    ],
+    "overall": 58
+  },
+  {
+    "id": 114,
+    "name": "Lively",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 182,
+    "pt": 116,
+    "stats": {
+      "attack": 47,
+      "physical": 57,
+      "control": 44,
+      "defense": 73,
+      "speed": 56,
+      "stamina": 63,
+      "grit": 54
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Toro travolgente",
+      "Nebbia velenosa",
+      "Falciata brutale"
+    ],
+    "overall": 56
+  },
+  {
+    "id": 115,
+    "name": "Hayseed",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 193,
+    "pt": 128,
+    "stats": {
+      "attack": 42,
+      "physical": 56,
+      "control": 52,
+      "defense": 77,
+      "speed": 58,
+      "stamina": 68,
+      "grit": 61
+    },
+    "techniques": [
+      "Spezzaginocchia",
+      "Colpo del kung fu",
+      "Vortice implacabile",
+      "Pallone rotante"
+    ],
+    "overall": 59
+  },
+  {
+    "id": 116,
+    "name": "Grower",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 187,
+    "pt": 113,
+    "stats": {
+      "attack": 53,
+      "physical": 53,
+      "control": 44,
+      "defense": 76,
+      "speed": 61,
+      "stamina": 68,
+      "grit": 61
+    },
+    "techniques": ["Effetto talpa", "Taglio roteante", "Spezzaginocchia", "Furia dei venti"],
+    "overall": 59
+  },
+  {
+    "id": 117,
+    "name": "Nevis",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 195,
+    "pt": 120,
+    "stats": {
+      "attack": 52,
+      "physical": 56,
+      "control": 51,
+      "defense": 70,
+      "speed": 59,
+      "stamina": 64,
+      "grit": 53
+    },
+    "techniques": ["Tiro dimensionale", "Scan difensivo", "Calcio di Tarzan", "Furia dei venti"],
+    "overall": 58
+  },
+  {
+    "id": 118,
+    "name": "Work",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 171,
+    "pt": 109,
+    "stats": {
+      "attack": 44,
+      "physical": 57,
+      "control": 54,
+      "defense": 70,
+      "speed": 54,
+      "stamina": 65,
+      "grit": 60
+    },
+    "techniques": [
+      "Spezzaginocchia",
+      "Triangolo ipnotico",
+      "Scatto repentino",
+      "Colpo del kung fu"
+    ],
+    "overall": 58
+  },
+  {
+    "id": 119,
+    "name": "Howells",
+    "team": "Farm",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 171,
+    "pt": 117,
+    "stats": {
+      "attack": 48,
+      "physical": 62,
+      "control": 54,
+      "defense": 75,
+      "speed": 54,
+      "stamina": 60,
+      "grit": 56
+    },
+    "techniques": ["Tackle fulmineo", "Spezzaginocchia", "Scimmia volante", "Ciclone"],
+    "overall": 58
+  },
+  {
+    "id": 120,
+    "name": "Milky",
+    "team": "Farm",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 178,
+    "pt": 100,
+    "stats": {
+      "attack": 40,
+      "physical": 54,
+      "control": 54,
+      "defense": 68,
+      "speed": 56,
+      "stamina": 63,
+      "grit": 56
+    },
+    "techniques": ["Furia dei venti", "Falciata brutale", "Taglio roteante", "Mannaia micidiale"],
+    "overall": 56
+  },
+  {
+    "id": 121,
+    "name": "Dawson",
+    "team": "Farm",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 187,
+    "pt": 108,
+    "stats": {
+      "attack": 57,
+      "physical": 55,
+      "control": 56,
+      "defense": 75,
+      "speed": 64,
+      "stamina": 66,
+      "grit": 76
+    },
+    "techniques": ["Effetto talpa", "Pallone rotante", "Difesa a spirale", "Lama d'energia"],
+    "overall": 64
+  },
+  {
+    "id": 122,
+    "name": "Spray",
+    "team": "Farm",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 169,
+    "pt": 125,
+    "stats": {
+      "attack": 71,
+      "physical": 70,
+      "control": 46,
+      "defense": 72,
+      "speed": 62,
+      "stamina": 66,
+      "grit": 71
+    },
+    "techniques": [
+      "Colpo del kung fu",
+      "Furia dei venti",
+      "Artiglio selvaggio",
+      "Super barriera di forza"
+    ],
+    "overall": 65
+  },
+  {
+    "id": 123,
+    "name": "Mother",
+    "team": "Farm",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 180,
+    "pt": 116,
+    "stats": {
+      "attack": 42,
+      "physical": 55,
+      "control": 63,
+      "defense": 76,
+      "speed": 53,
+      "stamina": 60,
+      "grit": 55
+    },
+    "techniques": ["Effetto talpa", "Lampo abbagliante", "Scivolata micidiale", "Taglio roteante"],
+    "overall": 58
+  },
+  {
+    "id": 124,
+    "name": "Roast",
+    "team": "Farm",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 193,
+    "pt": 104,
+    "stats": {
+      "attack": 63,
+      "physical": 58,
+      "control": 52,
+      "defense": 73,
+      "speed": 71,
+      "stamina": 61,
+      "grit": 70
+    },
+    "techniques": ["Pallone rotante", "Vortice implacabile", "Effetto talpa", "Lampo abbagliante"],
+    "overall": 64
+  },
+  {
+    "id": 125,
+    "name": "Muffs",
+    "team": "Farm",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 165,
+    "pt": 101,
+    "stats": {
+      "attack": 56,
+      "physical": 62,
+      "control": 62,
+      "defense": 74,
+      "speed": 66,
+      "stamina": 63,
+      "grit": 72
+    },
+    "techniques": ["Lampo abbagliante", "Furia dei venti", "Scatto repentino", "Spezzaginocchia"],
+    "overall": 65
+  },
+  {
+    "id": 126,
+    "name": "John Neville",
+    "team": "Kirkwood",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 127,
+    "pt": 140,
+    "stats": {
+      "attack": 78,
+      "physical": 62,
+      "control": 54,
+      "defense": 79,
+      "speed": 48,
+      "stamina": 51,
+      "grit": 44
+    },
+    "techniques": [
+      "Mega parata di forza",
+      "Colpo respingente",
+      "Muro di roccia",
+      "Barriera gigante"
+    ],
+    "overall": 59
+  },
+  {
+    "id": 127,
+    "name": "Simon Calier",
+    "team": "Kirkwood",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 112,
+    "pt": 168,
+    "stats": {
+      "attack": 50,
+      "physical": 41,
+      "control": 46,
+      "defense": 71,
+      "speed": 45,
+      "stamina": 48,
+      "grit": 47
+    },
+    "techniques": ["Scatto bruciante", "Lama d'energia", "Salto avvitato", "Pallone rotante"],
+    "overall": 50
+  },
+  {
+    "id": 128,
+    "name": "Malcom Night",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 209,
+    "pt": 180,
+    "stats": {
+      "attack": 63,
+      "physical": 76,
+      "control": 68,
+      "defense": 78,
+      "speed": 67,
+      "stamina": 64,
+      "grit": 70
+    },
+    "techniques": ["Scatto bruciante", "Tiro dai cento calci", "Taglio roteante", "Ciclone"],
+    "overall": 69
+  },
+  {
+    "id": 129,
+    "name": "Ricky Clover",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 156,
+    "pt": 137,
+    "stats": {
+      "attack": 53,
+      "physical": 52,
+      "control": 56,
+      "defense": 52,
+      "speed": 67,
+      "stamina": 45,
+      "grit": 54
+    },
+    "techniques": ["Difesa a spirale", "Freccia turbinosa", "Attacco meteorite", "Tornado inverso"],
+    "overall": 54
+  },
+  {
+    "id": 130,
+    "name": "Alfred Meenan",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 169,
+    "pt": 149,
+    "stats": {
+      "attack": 61,
+      "physical": 55,
+      "control": 55,
+      "defense": 60,
+      "speed": 55,
+      "stamina": 53,
+      "grit": 52
+    },
+    "techniques": ["Tackle fulmineo", "Freccia turbinosa", "Salto avvitato", "Grande illusione"],
+    "overall": 56
+  },
+  {
+    "id": 131,
+    "name": "Dan Mirthful",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 165,
+    "pt": 129,
+    "stats": {
+      "attack": 59,
+      "physical": 70,
+      "control": 49,
+      "defense": 65,
+      "speed": 46,
+      "stamina": 51,
+      "grit": 52
+    },
+    "techniques": ["Taglio roteante", "Terremoto", "Colpo del kung fu", "Lampo abbagliante"],
+    "overall": 56
+  },
+  {
+    "id": 132,
+    "name": "Eren Middleton",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 140,
+    "pt": 112,
+    "stats": {
+      "attack": 48,
+      "physical": 44,
+      "control": 55,
+      "defense": 47,
+      "speed": 55,
+      "stamina": 54,
+      "grit": 52
+    },
+    "techniques": ["Palude di mani", "Lama d'energia", "Grande illusione", "Colpo del battitore"],
+    "overall": 51
+  },
+  {
+    "id": 133,
+    "name": "Peter Wells",
+    "team": "Kirkwood",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 121,
+    "pt": 101,
+    "stats": {
+      "attack": 55,
+      "physical": 52,
+      "control": 52,
+      "defense": 46,
+      "speed": 47,
+      "stamina": 45,
+      "grit": 48
+    },
+    "techniques": ["Scivolata micidiale", "Taglio roteante", "Ciclone", "Tornado inverso"],
+    "overall": 49
+  },
+  {
+    "id": 134,
+    "name": "Zachary Moore",
+    "team": "Kirkwood",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 149,
+    "pt": 145,
+    "stats": {
+      "attack": 52,
+      "physical": 60,
+      "control": 60,
+      "defense": 52,
+      "speed": 63,
+      "stamina": 53,
+      "grit": 58
+    },
+    "techniques": ["Tiro del rapace", "Grande illusione", "Calcio gemello", "Turbo aliante"],
+    "overall": 57
+  },
+  {
+    "id": 135,
+    "name": "Toby Damian",
+    "team": "Kirkwood",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 173,
+    "pt": 133,
+    "stats": {
+      "attack": 54,
+      "physical": 56,
+      "control": 55,
+      "defense": 56,
+      "speed": 57,
+      "stamina": 56,
+      "grit": 55
+    },
+    "techniques": ["Salto avvitato", "Tornado inverso", "Tackle fulmineo", "Tiro roteante"],
+    "overall": 56
+  },
+  {
+    "id": 136,
+    "name": "York Nashmith",
+    "team": "Kirkwood",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 154,
+    "pt": 132,
+    "stats": {
+      "attack": 52,
+      "physical": 62,
+      "control": 57,
+      "defense": 61,
+      "speed": 54,
+      "stamina": 52,
+      "grit": 56
+    },
+    "techniques": ["Turbo aliante", "Tiro del rapace", "Scimmia volante", "Tornado inverso"],
+    "overall": 56
+  },
+  {
+    "id": 137,
+    "name": "Brody Gloom",
+    "team": "Kirkwood",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 136,
+    "pt": 125,
+    "stats": {
+      "attack": 54,
+      "physical": 46,
+      "control": 48,
+      "defense": 53,
+      "speed": 45,
+      "stamina": 52,
+      "grit": 54
+    },
+    "techniques": ["Scatto bruciante", "Calcio stordente", "Palude di mani", "Vortice magnetico"],
+    "overall": 50
+  },
+  {
+    "id": 138,
+    "name": "Victor Talis",
+    "team": "Kirkwood",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 145,
+    "pt": 177,
+    "stats": {
+      "attack": 55,
+      "physical": 52,
+      "control": 52,
+      "defense": 46,
+      "speed": 47,
+      "stamina": 45,
+      "grit": 48
+    },
+    "techniques": ["Vortice implacabile", "Taglio roteante", "Tiro dinamite", "Freccia turbinosa"],
+    "overall": 49
+  },
+  {
+    "id": 139,
+    "name": "Tyler Murdock",
+    "team": "Kirkwood",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 167,
+    "pt": 157,
+    "stats": {
+      "attack": 79,
+      "physical": 64,
+      "control": 68,
+      "defense": 56,
+      "speed": 60,
+      "stamina": 59,
+      "grit": 54
+    },
+    "techniques": ["Taglio roteante", "Tornado inverso", "Calcio stordente", "Triangolo Z"],
+    "overall": 63
+  },
+  {
+    "id": 140,
+    "name": "Thomas Murdock",
+    "team": "Kirkwood",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 180,
+    "pt": 152,
+    "stats": {
+      "attack": 68,
+      "physical": 70,
+      "control": 65,
+      "defense": 60,
+      "speed": 64,
+      "stamina": 62,
+      "grit": 61
+    },
+    "techniques": ["Salto avvitato", "Tornado inverso", "Scivolata micidiale", "Triangolo Z"],
+    "overall": 64
+  },
+  {
+    "id": 141,
+    "name": "Marvin Murdock",
+    "team": "Kirkwood",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 195,
+    "pt": 161,
+    "stats": {
+      "attack": 68,
+      "physical": 61,
+      "control": 61,
+      "defense": 66,
+      "speed": 60,
+      "stamina": 60,
+      "grit": 61
+    },
+    "techniques": ["Triangolo Z", "Grande illusione", "Tiro fulminante", "Turbo aliante"],
+    "overall": 62
+  },
+  {
+    "id": 142,
+    "name": "Icarus",
+    "team": "Zeus",
+    "position": "GK",
+    "attribute": "Vento",
+    "pe": 182,
+    "pt": 149,
+    "stats": {
+      "attack": 71,
+      "physical": 67,
+      "control": 66,
+      "defense": 79,
+      "speed": 44,
+      "stamina": 71,
+      "grit": 64
+    },
+    "techniques": ["Tiro del rapace", "Vortice implacabile", "Taglio roteante", "Salto temporale"],
+    "overall": 66
+  },
+  {
+    "id": 143,
+    "name": "Apollo",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 136,
+    "pt": 144,
+    "stats": {
+      "attack": 79,
+      "physical": 79,
+      "control": 62,
+      "defense": 73,
+      "speed": 53,
+      "stamina": 48,
+      "grit": 55
+    },
+    "techniques": ["Piede del giudizio", "Lampo abbagliante", "Trucco magico", "Grande turbine"],
+    "overall": 64
+  },
+  {
+    "id": 144,
+    "name": "Hephestus",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 171,
+    "pt": 156,
+    "stats": {
+      "attack": 60,
+      "physical": 64,
+      "control": 78,
+      "defense": 69,
+      "speed": 70,
+      "stamina": 64,
+      "grit": 62
+    },
+    "techniques": ["Grande turbine", "Tiro psichico", "Tornado di fuoco", "Ali di fuoco"],
+    "overall": 67
+  },
+  {
+    "id": 145,
+    "name": "Ares",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 138,
+    "pt": 153,
+    "stats": {
+      "attack": 71,
+      "physical": 79,
+      "control": 70,
+      "defense": 72,
+      "speed": 56,
+      "stamina": 57,
+      "grit": 60
+    },
+    "techniques": ["Piede del giudizio", "Palude di mani", "Calcio stordente", "Ruota infuocata"],
+    "overall": 66
+  },
+  {
+    "id": 146,
+    "name": "Dionysus",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 136,
+    "pt": 124,
+    "stats": {
+      "attack": 62,
+      "physical": 68,
+      "control": 66,
+      "defense": 79,
+      "speed": 50,
+      "stamina": 53,
+      "grit": 64
+    },
+    "techniques": ["Mega colpo", "Fulmine zig-zag", "Terremoto", "Meteora rimbalzante"],
+    "overall": 63
+  },
+  {
+    "id": 147,
+    "name": "Heracles",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 191,
+    "pt": 64,
+    "stats": {
+      "attack": 63,
+      "physical": 60,
+      "control": 66,
+      "defense": 79,
+      "speed": 69,
+      "stamina": 71,
+      "grit": 65
+    },
+    "techniques": ["Blocco difensivo insuperabile", "Terremoto", "Calcio stordente", "Mega colpo"],
+    "overall": 68
+  },
+  {
+    "id": 148,
+    "name": "Chronos",
+    "team": "Zeus",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 178,
+    "pt": 169,
+    "stats": {
+      "attack": 48,
+      "physical": 66,
+      "control": 62,
+      "defense": 79,
+      "speed": 63,
+      "stamina": 61,
+      "grit": 66
+    },
+    "techniques": ["Salto temporale", "Colpo del kung-fu", "Grande illusione", "Scatto bruciante"],
+    "overall": 64
+  },
+  {
+    "id": 149,
+    "name": "Artemis",
+    "team": "Zeus",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 127,
+    "pt": 184,
+    "stats": {
+      "attack": 62,
+      "physical": 66,
+      "control": 76,
+      "defense": 67,
+      "speed": 44,
+      "stamina": 45,
+      "grit": 58
+    },
+    "techniques": ["Salto temporale", "Freccia saettante", "Grande illusione", "Doppione"],
+    "overall": 60
+  },
+  {
+    "id": 150,
+    "name": "Medusa",
+    "team": "Zeus",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 173,
+    "pt": 152,
+    "stats": {
+      "attack": 69,
+      "physical": 78,
+      "control": 79,
+      "defense": 67,
+      "speed": 63,
+      "stamina": 62,
+      "grit": 62
+    },
+    "techniques": ["Ragnatela", "Ruota infuocata", "Tiro congelante", "Tiro del serpente"],
+    "overall": 69
+  },
+  {
+    "id": 151,
+    "name": "Hera",
+    "team": "Zeus",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 193,
+    "pt": 165,
+    "stats": {
+      "attack": 48,
+      "physical": 68,
+      "control": 60,
+      "defense": 67,
+      "speed": 64,
+      "stamina": 70,
+      "grit": 60
+    },
+    "techniques": [
+      "Freccia saettante",
+      "Meteora rimbalzante",
+      "Scivolata micidiale",
+      "Calcio stordente"
+    ],
+    "overall": 62
+  },
+  {
+    "id": 152,
+    "name": "Hermes",
+    "team": "Zeus",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 162,
+    "pt": 180,
+    "stats": {
+      "attack": 56,
+      "physical": 69,
+      "control": 69,
+      "defense": 68,
+      "speed": 57,
+      "stamina": 62,
+      "grit": 62
+    },
+    "techniques": ["Salto temporale", "Piede del giudizio", "Ciclone", "Ciclone incrociato"],
+    "overall": 63
+  },
+  {
+    "id": 153,
+    "name": "Athena",
+    "team": "Zeus",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 187,
+    "pt": 132,
+    "stats": {
+      "attack": 60,
+      "physical": 76,
+      "control": 64,
+      "defense": 63,
+      "speed": 71,
+      "stamina": 64,
+      "grit": 77
+    },
+    "techniques": ["Grande turbine", "Meteora rimbalzante", "Scan difensivo", "Scan offensivo"],
+    "overall": 68
+  },
+  {
+    "id": 154,
+    "name": "Demeter",
+    "team": "Zeus",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 151,
+    "pt": 149,
+    "stats": {
+      "attack": 77,
+      "physical": 64,
+      "control": 79,
+      "defense": 56,
+      "speed": 68,
+      "stamina": 63,
+      "grit": 68
+    },
+    "techniques": [
+      "Meteora rimbalzante",
+      "Grande turbine",
+      "Freccia saettante",
+      "Toro travolgente"
+    ],
+    "overall": 68
+  },
+  {
+    "id": 155,
+    "name": "Achilles",
+    "team": "Zeus",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 191,
+    "pt": 165,
+    "stats": {
+      "attack": 78,
+      "physical": 69,
+      "control": 61,
+      "defense": 50,
+      "speed": 65,
+      "stamina": 60,
+      "grit": 70
+    },
+    "techniques": ["Viluppo d'ombre", "Lama d'energia", "Piede del giudizio", "Freccia saettante"],
+    "overall": 65
+  },
+  {
+    "id": 156,
+    "name": "Hairtown",
+    "team": "Vecchie Glorie",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 202,
+    "pt": 173,
+    "stats": {
+      "attack": 70,
+      "physical": 65,
+      "control": 65,
+      "defense": 62,
+      "speed": 73,
+      "stamina": 60,
+      "grit": 71
+    },
+    "techniques": ["Taglio roteante", "Ali di fuoco", "Colpo del kung fu", "Tiro del serpente"],
+    "overall": 67
+  },
+  {
+    "id": 157,
+    "name": "Steaky",
+    "team": "Vecchie Glorie",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 193,
+    "pt": 173,
+    "stats": {
+      "attack": 62,
+      "physical": 75,
+      "control": 78,
+      "defense": 68,
+      "speed": 68,
+      "stamina": 67,
+      "grit": 68
+    },
+    "techniques": ["Fulmine zig-zag", "Difesa a spirale", "Toro travolgente", "Mannaia micidiale"],
+    "overall": 69
+  },
+  {
+    "id": 158,
+    "name": "MacHines",
+    "team": "Vecchie Glorie",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 213,
+    "pt": 173,
+    "stats": {
+      "attack": 68,
+      "physical": 68,
+      "control": 75,
+      "defense": 71,
+      "speed": 76,
+      "stamina": 68,
+      "grit": 73
+    },
+    "techniques": ["Scivolata micidiale", "Calcio stordente", "Spezzaginocchia", "Nebbia velenosa"],
+    "overall": 71
+  },
+  {
+    "id": 159,
+    "name": "Foreman",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 193,
+    "pt": 149,
+    "stats": {
+      "attack": 76,
+      "physical": 72,
+      "control": 64,
+      "defense": 64,
+      "speed": 68,
+      "stamina": 72,
+      "grit": 70
+    },
+    "techniques": ["Vortice implacabile", "Tiro ninja a valanga", "Effetto talpa", "Turbo aliante"],
+    "overall": 69
+  },
+  {
+    "id": 160,
+    "name": "Butler",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 215,
+    "pt": 184,
+    "stats": {
+      "attack": 72,
+      "physical": 71,
+      "control": 69,
+      "defense": 70,
+      "speed": 74,
+      "stamina": 69,
+      "grit": 78
+    },
+    "techniques": ["Lama d'energia", "Scan difensivo", "Tiro fulminante", "Illusione ottica"],
+    "overall": 72
+  },
+  {
+    "id": 161,
+    "name": "Nathaniel",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 209,
+    "pt": 172,
+    "stats": {
+      "attack": 64,
+      "physical": 73,
+      "control": 73,
+      "defense": 75,
+      "speed": 71,
+      "stamina": 66,
+      "grit": 65
+    },
+    "techniques": ["Fulmine zig-zag", "Colpo del battitore", "Lama d'energia", "Pugno propulsore"],
+    "overall": 70
+  },
+  {
+    "id": 162,
+    "name": "Suffolk",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 209,
+    "pt": 172,
+    "stats": {
+      "attack": 71,
+      "physical": 68,
+      "control": 70,
+      "defense": 69,
+      "speed": 77,
+      "stamina": 68,
+      "grit": 68
+    },
+    "techniques": ["Fulmine zig-zag", "Tiro dinamite", "Calcio stordente", "Spezzaginocchia"],
+    "overall": 70
+  },
+  {
+    "id": 163,
+    "name": "Tailor",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 200,
+    "pt": 197,
+    "stats": {
+      "attack": 73,
+      "physical": 72,
+      "control": 76,
+      "defense": 76,
+      "speed": 79,
+      "stamina": 72,
+      "grit": 70
+    },
+    "techniques": ["Trucco magico", "Tiro incrociato", "Barriera magnetica", "Grande illusione"],
+    "overall": 74
+  },
+  {
+    "id": 164,
+    "name": "Gladstone",
+    "team": "Vecchie Glorie",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 187,
+    "pt": 177,
+    "stats": {
+      "attack": 68,
+      "physical": 66,
+      "control": 68,
+      "defense": 60,
+      "speed": 72,
+      "stamina": 63,
+      "grit": 69
+    },
+    "techniques": ["Tiro incrociato", "Taglio roteante", "Calcio gemello", "Piede del giudizio"],
+    "overall": 67
+  },
+  {
+    "id": 165,
+    "name": "Heart",
+    "team": "Vecchie Glorie",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 209,
+    "pt": 181,
+    "stats": {
+      "attack": 60,
+      "physical": 62,
+      "control": 66,
+      "defense": 63,
+      "speed": 72,
+      "stamina": 65,
+      "grit": 64
+    },
+    "techniques": ["Lama d'energia", "Colpo del kung fu", "Colpo ripetuto", "Maglio del guardiano"],
+    "overall": 65
+  },
+  {
+    "id": 166,
+    "name": "Poe",
+    "team": "Vecchie Glorie",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 217,
+    "pt": 173,
+    "stats": {
+      "attack": 64,
+      "physical": 68,
+      "control": 79,
+      "defense": 70,
+      "speed": 69,
+      "stamina": 64,
+      "grit": 69
+    },
+    "techniques": ["Lama d'energia", "Viluppo d'ombre", "Scan offensivo", "Ombra avvolgente"],
+    "overall": 69
+  },
+  {
+    "id": 167,
+    "name": "Ugola",
+    "team": "Vecchie Glorie",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 191,
+    "pt": 189,
+    "stats": {
+      "attack": 62,
+      "physical": 72,
+      "control": 72,
+      "defense": 76,
+      "speed": 65,
+      "stamina": 72,
+      "grit": 65
+    },
+    "techniques": ["Tiro fantasma", "Trampolino Inazuma", "Tackle fulmineo", "Freccia saettante"],
+    "overall": 69
+  },
+  {
+    "id": 168,
+    "name": "Builder",
+    "team": "Vecchie Glorie",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 195,
+    "pt": 173,
+    "stats": {
+      "attack": 69,
+      "physical": 69,
+      "control": 64,
+      "defense": 60,
+      "speed": 63,
+      "stamina": 77,
+      "grit": 64
+    },
+    "techniques": ["Muro di roccia", "Tornado di fuoco", "Dribbling rovente", "Ali di fuoco"],
+    "overall": 67
+  },
+  {
+    "id": 169,
+    "name": "Yuma",
+    "team": "Street Sally's",
+    "position": "GK",
+    "attribute": "Montagna",
+    "pe": 129,
+    "pt": 80,
+    "stats": {
+      "attack": 44,
+      "physical": 44,
+      "control": 43,
+      "defense": 56,
+      "speed": 49,
+      "stamina": 46,
+      "grit": 45
+    },
+    "techniques": [
+      "Mega parata di forza",
+      "Maglio del guardiano",
+      "Raffica esplosiva",
+      "Blocco difensivo insuperabile"
+    ],
+    "overall": 47
+  },
+  {
+    "id": 170,
+    "name": "Holmes",
+    "team": "Street Sally's",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 81,
+    "pt": 174,
+    "stats": {
+      "attack": 34,
+      "physical": 28,
+      "control": 34,
+      "defense": 64,
+      "speed": 39,
+      "stamina": 31,
+      "grit": 77
+    },
+    "techniques": ["Tiro fulminante", "Scatto bruciante", "Tiro congelante", "Toro travolgente"],
+    "overall": 44
+  },
+  {
+    "id": 171,
+    "name": "Daltry",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 114,
+    "pt": 60,
+    "stats": {
+      "attack": 44,
+      "physical": 45,
+      "control": 49,
+      "defense": 51,
+      "speed": 49,
+      "stamina": 40,
+      "grit": 43
+    },
+    "techniques": ["Difesa a spirale", "Clown equilibrista", "Vortice d'aria", "Trasformazione"],
+    "overall": 46
+  },
+  {
+    "id": 172,
+    "name": "Lovely",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 138,
+    "pt": 85,
+    "stats": {
+      "attack": 49,
+      "physical": 44,
+      "control": 44,
+      "defense": 44,
+      "speed": 44,
+      "stamina": 51,
+      "grit": 44
+    },
+    "techniques": [
+      "Clown equilibrista",
+      "Vortice implacabile",
+      "Grande illusione",
+      "Tiro ninja a valanga"
+    ],
+    "overall": 46
+  },
+  {
+    "id": 173,
+    "name": "Fielding",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 121,
+    "pt": 81,
+    "stats": {
+      "attack": 44,
+      "physical": 49,
+      "control": 48,
+      "defense": 51,
+      "speed": 48,
+      "stamina": 40,
+      "grit": 40
+    },
+    "techniques": ["Viluppo d'ombre", "Ninja dribbling", "Ombra avvolgente", "Triangolo ipnotico"],
+    "overall": 46
+  },
+  {
+    "id": 174,
+    "name": "Knuckles",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 136,
+    "pt": 72,
+    "stats": {
+      "attack": 60,
+      "physical": 52,
+      "control": 51,
+      "defense": 41,
+      "speed": 41,
+      "stamina": 48,
+      "grit": 49
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Toro travolgente",
+      "Terremoto",
+      "Effetto talpa"
+    ],
+    "overall": 49
+  },
+  {
+    "id": 175,
+    "name": "Crumb",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 121,
+    "pt": 72,
+    "stats": {
+      "attack": 40,
+      "physical": 44,
+      "control": 44,
+      "defense": 43,
+      "speed": 44,
+      "stamina": 48,
+      "grit": 45
+    },
+    "techniques": [
+      "Tackle fulmineo",
+      "Vortice implacabile",
+      "Spezzaginocchia",
+      "Tiro ninja a valanga"
+    ],
+    "overall": 44
+  },
+  {
+    "id": 176,
+    "name": "Stager",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 129,
+    "pt": 81,
+    "stats": {
+      "attack": 40,
+      "physical": 49,
+      "control": 44,
+      "defense": 51,
+      "speed": 49,
+      "stamina": 50,
+      "grit": 51
+    },
+    "techniques": [
+      "Tiro dimensionale",
+      "Trasformazione",
+      "Colpo del battitore",
+      "Ombra avvolgente"
+    ],
+    "overall": 48
+  },
+  {
+    "id": 177,
+    "name": "Sheldon",
+    "team": "Street Sally's",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 127,
+    "pt": 84,
+    "stats": {
+      "attack": 42,
+      "physical": 48,
+      "control": 45,
+      "defense": 53,
+      "speed": 42,
+      "stamina": 40,
+      "grit": 43
+    },
+    "techniques": [
+      "Blocco difensivo insuperabile",
+      "Mannaia micidiale",
+      "Maglio del guardiano",
+      "Lama d'energia"
+    ],
+    "overall": 45
+  },
+  {
+    "id": 178,
+    "name": "Squirrel",
+    "team": "Street Sally's",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 129,
+    "pt": 137,
+    "stats": {
+      "attack": 43,
+      "physical": 43,
+      "control": 50,
+      "defense": 45,
+      "speed": 47,
+      "stamina": 45,
+      "grit": 44
+    },
+    "techniques": ["Scatto bruciante", "Trucco magico", "Scivolata micidiale", "Colpo del kung fu"],
+    "overall": 45
+  },
+  {
+    "id": 179,
+    "name": "Sandstone",
+    "team": "Street Sally's",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 125,
+    "pt": 61,
+    "stats": {
+      "attack": 54,
+      "physical": 58,
+      "control": 41,
+      "defense": 48,
+      "speed": 45,
+      "stamina": 46,
+      "grit": 51
+    },
+    "techniques": ["Tiro fulminante", "Dragon Crash", "Colpo del battitore", "Calcio stordente"],
+    "overall": 49
+  },
+  {
+    "id": 180,
+    "name": "Riversong",
+    "team": "Street Sally's",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 121,
+    "pt": 61,
+    "stats": {
+      "attack": 40,
+      "physical": 50,
+      "control": 50,
+      "defense": 48,
+      "speed": 40,
+      "stamina": 42,
+      "grit": 47
+    },
+    "techniques": ["Tiro fulminante", "Scatto bruciante", "Tiro dinamite", "Calcio gemello"],
+    "overall": 45
+  },
+  {
+    "id": 181,
+    "name": "Prentice",
+    "team": "Street Sally's",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 116,
+    "pt": 73,
+    "stats": {
+      "attack": 46,
+      "physical": 46,
+      "control": 56,
+      "defense": 44,
+      "speed": 42,
+      "stamina": 48,
+      "grit": 49
+    },
+    "techniques": ["Tiro dinamite", "Dribbling rovente", "Calcio gemello", "Tackle fulmineo"],
+    "overall": 47
+  },
+  {
+    "id": 182,
+    "name": "Baughan",
+    "team": "Street Sally's",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 116,
+    "pt": 68,
+    "stats": {
+      "attack": 45,
+      "physical": 41,
+      "control": 46,
+      "defense": 48,
+      "speed": 40,
+      "stamina": 51,
+      "grit": 44
+    },
+    "techniques": ["Tiro fulminante", "Colpo del kung fu", "Saetta spiovente", "Fulmine zig-zag"],
+    "overall": 45
+  },
+  {
+    "id": 183,
+    "name": "Herman Muller",
+    "team": "Inazuma KFC",
+    "position": "GK",
+    "attribute": "Vento",
+    "pe": 143,
+    "pt": 109,
+    "stats": {
+      "attack": 40,
+      "physical": 50,
+      "control": 44,
+      "defense": 47,
+      "speed": 44,
+      "stamina": 46,
+      "grit": 45
+    },
+    "techniques": ["Pugno a pressa", "Pugno propulsore", "Trasformazione", "Vortice d'aria"],
+    "overall": 45
+  },
+  {
+    "id": 184,
+    "name": "Bart Grantham",
+    "team": "Inazuma KFC",
+    "position": "GK",
+    "attribute": "Albero",
+    "pe": 101,
+    "pt": 180,
+    "stats": {
+      "attack": 38,
+      "physical": 35,
+      "control": 29,
+      "defense": 66,
+      "speed": 28,
+      "stamina": 29,
+      "grit": 64
+    },
+    "techniques": [
+      "Clown equilibrista",
+      "Vortice implacabile",
+      "Mega parata di forza",
+      "Barriera gigante"
+    ],
+    "overall": 41
+  },
+  {
+    "id": 185,
+    "name": "Izzy Island",
+    "team": "Inazuma KFC",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 136,
+    "pt": 65,
+    "stats": {
+      "attack": 42,
+      "physical": 40,
+      "control": 48,
+      "defense": 41,
+      "speed": 41,
+      "stamina": 48,
+      "grit": 44
+    },
+    "techniques": ["Vortice implacabile", "Scan offensivo", "Scan difensivo", "Ragnatela"],
+    "overall": 43
+  },
+  {
+    "id": 186,
+    "name": "Robert Silver",
+    "team": "Inazuma KFC",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 125,
+    "pt": 73,
+    "stats": {
+      "attack": 46,
+      "physical": 41,
+      "control": 51,
+      "defense": 44,
+      "speed": 41,
+      "stamina": 48,
+      "grit": 44
+    },
+    "techniques": ["Scatto repentino", "Tempesta di polvere", "Trasformazione", "Spezzaginocchia"],
+    "overall": 45
+  },
+  {
+    "id": 187,
+    "name": "Sothern Newman",
+    "team": "Inazuma KFC",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 127,
+    "pt": 60,
+    "stats": {
+      "attack": 45,
+      "physical": 44,
+      "control": 48,
+      "defense": 60,
+      "speed": 43,
+      "stamina": 49,
+      "grit": 47
+    },
+    "techniques": ["Muro di roccia", "Super armadillo", "Pugno a pressa", "Barriera gigante"],
+    "overall": 48
+  },
+  {
+    "id": 188,
+    "name": "Keth Claus",
+    "team": "Inazuma KFC",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 112,
+    "pt": 84,
+    "stats": {
+      "attack": 41,
+      "physical": 41,
+      "control": 48,
+      "defense": 40,
+      "speed": 60,
+      "stamina": 40,
+      "grit": 46
+    },
+    "techniques": [
+      "Scatto bruciante",
+      "Tiro dei cento calci",
+      "Scimmia volante",
+      "Spezzaginocchia"
+    ],
+    "overall": 45
+  },
+  {
+    "id": 189,
+    "name": "Irwin Hall",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 162,
+    "pt": 69,
+    "stats": {
+      "attack": 40,
+      "physical": 48,
+      "control": 51,
+      "defense": 43,
+      "speed": 41,
+      "stamina": 40,
+      "grit": 41
+    },
+    "techniques": [
+      "Clown equilibrista",
+      "Tempesta di polvere",
+      "Lampo abbagliante",
+      "Spezzaginocchia"
+    ],
+    "overall": 43
+  },
+  {
+    "id": 190,
+    "name": "Mitch Grumble",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 110,
+    "pt": 65,
+    "stats": {
+      "attack": 48,
+      "physical": 48,
+      "control": 43,
+      "defense": 48,
+      "speed": 40,
+      "stamina": 46,
+      "grit": 41
+    },
+    "techniques": ["Grande illusione", "Fulmine zig-zag", "Tiro dimensionale", "Ombra avvolgente"],
+    "overall": 45
+  },
+  {
+    "id": 191,
+    "name": "Taylor Higgins",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 134,
+    "pt": 65,
+    "stats": {
+      "attack": 44,
+      "physical": 43,
+      "control": 50,
+      "defense": 48,
+      "speed": 40,
+      "stamina": 48,
+      "grit": 40
+    },
+    "techniques": ["Clown equilibrista", "Difesa a spirale", "Fulmine zig-zag", "Calcio gemello"],
+    "overall": 45
+  },
+  {
+    "id": 192,
+    "name": "Michael Riverside",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 138,
+    "pt": 77,
+    "stats": {
+      "attack": 51,
+      "physical": 46,
+      "control": 50,
+      "defense": 49,
+      "speed": 40,
+      "stamina": 43,
+      "grit": 48
+    },
+    "techniques": ["Scatto bruciante", "Tackle fulmineo", "Calcio di Tarzan", "Pallone rotante"],
+    "overall": 47
+  },
+  {
+    "id": 193,
+    "name": "Jamie Cool",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 162,
+    "pt": 76,
+    "stats": {
+      "attack": 47,
+      "physical": 40,
+      "control": 44,
+      "defense": 48,
+      "speed": 52,
+      "stamina": 52,
+      "grit": 51
+    },
+    "techniques": ["Tiro del rapace", "Scatto repentino", "Tackle fulmineo", "Furia dei venti"],
+    "overall": 48
+  },
+  {
+    "id": 194,
+    "name": "Karl Blue",
+    "team": "Inazuma KFC",
+    "position": "MF",
+    "attribute": "Montagna",
+    "pe": 114,
+    "pt": 76,
+    "stats": {
+      "attack": 46,
+      "physical": 48,
+      "control": 47,
+      "defense": 44,
+      "speed": 51,
+      "stamina": 46,
+      "grit": 48
+    },
+    "techniques": ["Scatto repentino", "Viluppo d'ombre", "Trasformazione", "Spezzaginocchia"],
+    "overall": 47
+  },
+  {
+    "id": 195,
+    "name": "Theakston Plank",
+    "team": "Inazuma KFC",
+    "position": "FW",
+    "attribute": "Vento",
+    "pe": 121,
+    "pt": 80,
+    "stats": {
+      "attack": 48,
+      "physical": 50,
+      "control": 42,
+      "defense": 45,
+      "speed": 58,
+      "stamina": 41,
+      "grit": 51
+    },
+    "techniques": [
+      "Tiro della cometa",
+      "Vortice implacabile",
+      "taglio roteante",
+      "Colpo del kung fu"
+    ],
+    "overall": 48
+  },
+  {
+    "id": 196,
+    "name": "Hans Randall",
+    "team": "Inazuma KFC",
+    "position": "FW",
+    "attribute": "Fuoco",
+    "pe": 169,
+    "pt": 65,
+    "stats": {
+      "attack": 64,
+      "physical": 40,
+      "control": 40,
+      "defense": 51,
+      "speed": 48,
+      "stamina": 56,
+      "grit": 44
+    },
+    "techniques": ["Scatto bruciante", "Tiro della cometa", "Fulmine zig-zag", "Dragon Crash"],
+    "overall": 49
+  },
+  {
+    "id": 197,
+    "name": "Ken Cake",
+    "team": "Inazuma KFC",
+    "position": "FW",
+    "attribute": "Montagna",
+    "pe": 123,
+    "pt": 88,
+    "stats": {
+      "attack": 49,
+      "physical": 40,
+      "control": 40,
+      "defense": 40,
+      "speed": 51,
+      "stamina": 49,
+      "grit": 46
+    },
+    "techniques": [
+      "Colpo a spirale",
+      "Blocco difensivo insuperabile",
+      "Toro travolgente",
+      "Tiro incrociato"
+    ],
+    "overall": 45
+  },
+  {
+    "id": 198,
+    "name": "Ingram",
+    "team": "Umbrella",
+    "position": "GK",
+    "attribute": "Fuoco",
+    "pe": 149,
+    "pt": 113,
+    "stats": {
+      "attack": 44,
+      "physical": 71,
+      "control": 52,
+      "defense": 74,
+      "speed": 47,
+      "stamina": 57,
+      "grit": 78
+    },
+    "techniques": ["Parata vortice", "Tiro roteante", "Ciclone incrociato", "Tornado inverso"],
+    "overall": 60
+  },
+  {
+    "id": 199,
+    "name": "Banker",
+    "team": "Umbrella",
+    "position": "GK",
+    "attribute": "Vento",
+    "pe": 138,
+    "pt": 122,
+    "stats": {
+      "attack": 50,
+      "physical": 45,
+      "control": 51,
+      "defense": 63,
+      "speed": 50,
+      "stamina": 45,
+      "grit": 75
+    },
+    "techniques": ["Tiro roteante", "Tiro della cometa", "Tiro fantasma", "Tiro dei cento calci"],
+    "overall": 54
+  },
+  {
+    "id": 200,
+    "name": "Sefton",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 151,
+    "pt": 109,
+    "stats": {
+      "attack": 53,
+      "physical": 49,
+      "control": 61,
+      "defense": 54,
+      "speed": 67,
+      "stamina": 54,
+      "grit": 55
+    },
+    "techniques": ["Taglio roteante", "Vortice implacabile", "Colpo del kung fu", "Ragnatela"],
+    "overall": 56
+  },
+  {
+    "id": 201,
+    "name": "Caperock",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 140,
+    "pt": 113,
+    "stats": {
+      "attack": 54,
+      "physical": 50,
+      "control": 46,
+      "defense": 45,
+      "speed": 58,
+      "stamina": 48,
+      "grit": 53
+    },
+    "techniques": [
+      "Scivolata micidiale",
+      "Mega parata di forza",
+      "Lama d'energia",
+      "Colpo del battitore"
+    ],
+    "overall": 51
+  },
+  {
+    "id": 202,
+    "name": "Strike",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Fuoco",
+    "pe": 132,
+    "pt": 109,
+    "stats": {
+      "attack": 48,
+      "physical": 50,
+      "control": 64,
+      "defense": 47,
+      "speed": 56,
+      "stamina": 51,
+      "grit": 53
+    },
+    "techniques": ["Tackle fulmineo", "Rovesciata volante", "Lama d'energia", "Tiro incrociato"],
+    "overall": 53
+  },
+  {
+    "id": 203,
+    "name": "Chops",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Albero",
+    "pe": 136,
+    "pt": 120,
+    "stats": {
+      "attack": 62,
+      "physical": 63,
+      "control": 55,
+      "defense": 44,
+      "speed": 53,
+      "stamina": 55,
+      "grit": 49
+    },
+    "techniques": ["Difesa a spirale", "Lama d'energia", "Scimmia volante", "Ciclone"],
+    "overall": 54
+  },
+  {
+    "id": 204,
+    "name": "Porter",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 145,
+    "pt": 112,
+    "stats": {
+      "attack": 45,
+      "physical": 56,
+      "control": 44,
+      "defense": 60,
+      "speed": 44,
+      "stamina": 52,
+      "grit": 46
+    },
+    "techniques": ["Scivolata micidiale", "Toro travolgente", "Muro di roccia", "Ruota infuocata"],
+    "overall": 50
+  },
+  {
+    "id": 205,
+    "name": "Molehill",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Vento",
+    "pe": 123,
+    "pt": 113,
+    "stats": {
+      "attack": 53,
+      "physical": 48,
+      "control": 68,
+      "defense": 48,
+      "speed": 55,
+      "stamina": 49,
+      "grit": 46
+    },
+    "techniques": ["Rovesciata volante", "Scatto repentino", "Ninja dribbling", "Calcio gemello"],
+    "overall": 52
+  },
+  {
+    "id": 206,
+    "name": "Most",
+    "team": "Umbrella",
+    "position": "DF",
+    "attribute": "Montagna",
+    "pe": 191,
+    "pt": 165,
+    "stats": {
+      "attack": 65,
+      "physical": 60,
+      "control": 60,
+      "defense": 68,
+      "speed": 63,
+      "stamina": 61,
+      "grit": 64
+    },
+    "techniques": [
+      "Scatto bruciante",
+      "Super armadillo",
+      "Blocco difensivo insuperabile",
+      "Pugno a pressa"
+    ],
+    "overall": 63
+  },
+  {
+    "id": 207,
+    "name": "Chaney",
+    "team": "Umbrella",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 136,
+    "pt": 121,
+    "stats": {
+      "attack": 46,
+      "physical": 48,
+      "control": 48,
+      "defense": 45,
+      "speed": 66,
+      "stamina": 48,
+      "grit": 49
+    },
+    "techniques": ["Tiro fulminante", "Tiro dinamite", "Colpo del battitore", "Tornado inverso"],
+    "overall": 50
+  },
+  {
+    "id": 208,
+    "name": "Rhymes",
+    "team": "Umbrella",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 140,
+    "pt": 140,
+    "stats": {
+      "attack": 47,
+      "physical": 48,
+      "control": 52,
+      "defense": 53,
+      "speed": 46,
+      "stamina": 45,
+      "grit": 48
+    },
+    "techniques": [
+      "Clown equilibrista",
+      "Vortice implacabile",
+      "Pallone roteante",
+      "Ruota infuocata"
+    ],
+    "overall": 48
+  },
+  {
+    "id": 209,
+    "name": "Tunk",
+    "team": "Umbrella",
+    "position": "MF",
+    "attribute": "Fuoco",
+    "pe": 145,
+    "pt": 109,
+    "stats": {
+      "attack": 55,
+      "physical": 53,
+      "control": 44,
+      "defense": 62,
+      "speed": 55,
+      "stamina": 47,
+      "grit": 54
+    },
+    "techniques": ["Colpo a spirale", "Viluppo d'ombre", "Calcio stordente", "Calcio di Tarzan"],
+    "overall": 53
+  },
+  {
+    "id": 210,
+    "name": "Morefield",
+    "team": "Umbrella",
+    "position": "MF",
+    "attribute": "Vento",
+    "pe": 167,
+    "pt": 129,
+    "stats": {
+      "attack": 59,
+      "physical": 56,
+      "control": 58,
+      "defense": 52,
+      "speed": 48,
+      "stamina": 52,
+      "grit": 72
+    },
+    "techniques": ["Scatto repentino", "Tiro roteante", "Tiro dinamite", "Tiro congelante"],
+    "overall": 57
+  },
+  {
+    "id": 211,
+    "name": "Scott",
+    "team": "Umbrella",
+    "position": "MF",
+    "attribute": "Albero",
+    "pe": 129,
+    "pt": 109,
+    "stats": {
+      "attack": 44,
+      "physical": 52,
+      "control": 47,
+      "defense": 50,
+      "speed": 55,
+      "stamina": 52,
+      "grit": 44
+    },
+    "techniques": ["Scan difensivo", "Trucco magico", "Trasformazione", "Scan offensivo"],
+    "overall": 49
+  },
+  {
+    "id": 212,
+    "name": "Cyborg",
+    "team": "Umbrella",
+    "position": "FW",
+    "attribute": "Albero",
+    "pe": 123,
+    "pt": 165,
+    "stats": {
+      "attack": 49,
+      "physical": 55,
+      "control": 63,
+      "defense": 51,
+      "speed": 51,
+      "stamina": 56,
+      "grit": 65
+    },
+    "techniques": ["Tiro del serpente", "Scan offensivo", "Fulmine zig-zag", "Saetta spiovente"],
+    "overall": 56
+  }
+]
